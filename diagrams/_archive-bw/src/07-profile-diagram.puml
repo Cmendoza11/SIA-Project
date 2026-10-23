@@ -1,0 +1,75 @@
+@startuml 07-profile-diagram
+!include _style.iuml
+hide circle
+hide empty members
+skinparam classAttributeIconSize 0
+title Vertex Commerce Inc. - Profile Diagram (EverShop ERP Profile)
+
+package "<<profile>> VertexERP" as profile {
+  class "Module" <<stereotype>> {
+    moduleId : String
+    isCustom : Boolean
+  }
+  class "Route" <<stereotype>> {
+    path : String
+    methods : String[]
+    access : {public, private}
+  }
+  class "Middleware" <<stereotype>> {
+    runsAfter : String
+    runsBefore : String
+  }
+  class "Subscriber" <<stereotype>> {
+    eventName : String
+  }
+  class "Migration" <<stereotype>> {
+    version : String
+  }
+  class "GraphQLType" <<stereotype>> {
+    schema : {admin, storefront}
+  }
+  class "LedgerAccount" <<stereotype>> {
+    code : String
+    accountType : AccountType
+    normalBalance : {debit, credit}
+  }
+  class "AutoPosted" <<stereotype>> {
+    sourceType : String
+    sourceEvent : {sale, payment, refund, cancel}
+  }
+  enum AccountType {
+    asset
+    liability
+    equity
+    revenue
+    expense
+  }
+}
+
+package "UML Metaclasses" as uml {
+  class "Package" <<metaclass>>
+  class "Component" <<metaclass>>
+  class "Interface" <<metaclass>>
+  class "Operation" <<metaclass>>
+  class "Artifact" <<metaclass>>
+  class "Class" <<metaclass>>
+}
+
+"Module" -up-> "Package" : <<extend>>
+"Route" -up-> "Interface" : <<extend>>
+"Middleware" -up-> "Operation" : <<extend>>
+"Subscriber" -up-> "Component" : <<extend>>
+"Migration" -up-> "Artifact" : <<extend>>
+"GraphQLType" -up-> "Class" : <<extend>>
+"LedgerAccount" -up-> "Class" : <<extend>>
+"AutoPosted" -up-> "Class" : <<extend>>
+"LedgerAccount" ..> AccountType
+
+note bottom of profile
+  Applied example:
+  <<Module>> accounting {isCustom = true}
+  <<Route>> createAccountingJournal {path = /api/accounting/journal-entries}
+  <<Subscriber>> postSalesEntry {eventName = order_placed}
+  <<AutoPosted>> JE-000001 {sourceType = order, sourceEvent = sale}
+end note
+@enduml

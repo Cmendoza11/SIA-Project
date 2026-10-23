@@ -1,0 +1,93 @@
+@startuml 12-object-diagram
+!include _style.iuml
+hide circle
+title Vertex Commerce Inc. - Object Diagram (Snapshot after Order #10001 was paid)
+
+object "order10001 : Order" as o1 {
+  orderNumber = "10001"
+  paymentMethod = "cod"
+  paymentStatus = "paid"
+  currency = "PHP"
+  subTotal = 30.00
+  shippingFeeExclTax = 100.00
+  grandTotal = 130.00
+}
+
+object "je1 : JournalEntry" as je1 {
+  entryNumber = "JE-000001"
+  description = "Sale - Order #10001"
+  reference = "#10001"
+  sourceEvent = "sale"
+}
+
+object "je2 : JournalEntry" as je2 {
+  entryNumber = "JE-000002"
+  description = "Payment received - Order #10001"
+  reference = "#10001"
+  sourceEvent = "payment"
+}
+
+object "l1 : JournalLine" as l1 {
+  debit = 130.00
+  credit = 0.00
+}
+object "l2 : JournalLine" as l2 {
+  debit = 0.00
+  credit = 30.00
+}
+object "l3 : JournalLine" as l3 {
+  debit = 0.00
+  credit = 100.00
+}
+object "l4 : JournalLine" as l4 {
+  debit = 130.00
+  credit = 0.00
+}
+object "l5 : JournalLine" as l5 {
+  debit = 0.00
+  credit = 130.00
+}
+
+object "ar : AccountingAccount" as ar {
+  code = "1100"
+  name = "Accounts Receivable"
+  type = asset
+}
+object "sales : AccountingAccount" as sales {
+  code = "4000"
+  name = "Sales Revenue"
+  type = revenue
+}
+object "ship : AccountingAccount" as ship {
+  code = "4300"
+  name = "Shipping Income"
+  type = revenue
+}
+object "cash : AccountingAccount" as cash {
+  code = "1000"
+  name = "Cash on Hand"
+  type = asset
+}
+
+object "settings : AccountingSettings" as st {
+  companyName = "Vertex Commerce Inc."
+  currency = "PHP"
+  entryPrefix = "JE-"
+  autoPost = true
+}
+
+je1 --> o1 : source
+je2 --> o1 : source
+je1 *-- l1
+je1 *-- l2
+je1 *-- l3
+je2 *-- l4
+je2 *-- l5
+l1 --> ar
+l2 --> sales
+l3 --> ship
+l4 --> cash
+l5 --> ar
+st ..> cash : cashCod
+st ..> ar : receivable
+@enduml

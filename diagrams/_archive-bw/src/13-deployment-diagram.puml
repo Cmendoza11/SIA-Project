@@ -1,0 +1,49 @@
+@startuml 13-deployment-diagram
+!include _style.iuml
+title Vertex Commerce Inc. - Deployment Diagram
+
+node "Customer Device\n<<device>>" as cdev {
+  node "Web Browser\n<<execution environment>>" as cb {
+    artifact "frontStore bundle\n(JS/CSS)" as fsb
+  }
+}
+
+node "Staff Workstation\n<<device>>" as sdev {
+  node "Web Browser\n<<execution environment>>" as sb {
+    artifact "admin bundle\n(JS/CSS)" as adb
+  }
+}
+
+node "Cloud VM - Singapore Region\n<<device>>" as vm {
+  node "Docker Engine\n<<execution environment>>" as docker {
+    node "app container (evershop/evershop)\n<<container>>" as appc {
+      node "Node.js 20\n<<execution environment>>" as node20 {
+        artifact "evershop dist/\nExpress server :3000" as dist
+        artifact "accounting\nmodule" as accart
+        artifact "event-manager\nprocess" as evm
+      }
+      folder "media/" as mediaf
+    }
+    node "db container (postgres:16)\n<<container>>" as dbc {
+      database "PostgreSQL 16\n:5432\nvolume postgres-data" as pgdb
+    }
+  }
+}
+
+node "External Services\n(HTTPS / SMTP)" as extn {
+  node "Stripe API\n<<external>>" as stripe
+  node "PayPal API\n<<external>>" as paypal
+  node "SMTP Server\n<<external>>" as smtp
+}
+
+node "Object Storage\n<<device>>" as obj {
+  artifact "nightly pg_dump\nbackups" as dump
+}
+
+cdev -down- vm : HTTPS
+sdev -down- vm : HTTPS
+dist -down- pgdb : TCP 5432\n(MyEverShop network)
+evm -down- pgdb : LISTEN / NOTIFY
+vm -right- extn
+pgdb -down- obj : nightly backup
+@enduml

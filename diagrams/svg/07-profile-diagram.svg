@@ -1,0 +1,224 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="1567" viewBox="0 0 950 1567" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<defs>
+  <marker id="m-arrow" viewBox="0 0 11 11" refX="0" refY="5.5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.8 L11,5.5 L0,10.2 Z" fill="#334155"/></marker>
+  <marker id="m-open" viewBox="0 0 12 12" refX="11.4" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0.8,0.8 L11.4,6 L0.8,11.2" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter"/></marker>
+  <marker id="m-tri" viewBox="0 0 14 16" refX="0" refY="8" markerWidth="14" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0.7,0.8 L13.4,8 L0.7,15.2 Z" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/></marker>
+  <marker id="m-triF" viewBox="0 0 14 16" refX="0" refY="8" markerWidth="14" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0.7,0.8 L13.4,8 L0.7,15.2 Z" fill="#334155" stroke="#334155" stroke-width="1.2"/></marker>
+  <marker id="m-diamond" viewBox="0 0 18 12" refX="0" refY="6" markerWidth="18" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0.6,6 L9,0.8 L17.4,6 L9,11.2 Z" fill="#334155" stroke="#334155" stroke-width="1.2"/></marker>
+  <marker id="m-diamondO" viewBox="0 0 18 12" refX="0" refY="6" markerWidth="18" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0.6,6 L9,0.8 L17.4,6 L9,11.2 Z" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<path d="M24,120 V100 H166.05400000000003 V120" fill="#E2E8F0" stroke="#64748B" stroke-width="1.5"/>
+<rect x="24" y="120" width="226" height="1041" fill="#FBFCFE" stroke="#64748B" stroke-width="1.5"/>
+<text x="34" y="114.0" font-size="11" fill="#1E293B" text-anchor="start" font-weight="bold">«metamodel» UML 2.5</text>
+<path d="M276,120 V100 H404.4008 V120" fill="#E1D5F7" stroke="#6B46C1" stroke-width="1.5"/>
+<rect x="276" y="120" width="650" height="1041" fill="#FCFAFF" stroke="#6B46C1" stroke-width="1.5"/>
+<text x="286" y="114.0" font-size="11" fill="#31205C" text-anchor="start" font-weight="bold">«profile» VertexERP</text>
+<path d="M24,1221 V1201 H267.62909999999994 V1221" fill="#FBEAA6" stroke="#9A7400" stroke-width="1.5"/>
+<rect x="24" y="1221" width="902" height="240" fill="#FFFDF2" stroke="#9A7400" stroke-width="1.5"/>
+<text x="34" y="1215.0" font-size="11" fill="#433200" text-anchor="start" font-weight="bold">Vertex Commerce model — profile applied</text>
+<text x="36" y="1501.0" font-size="11.5" fill="#5B6B7F" text-anchor="start" font-weight="bold">Legend</text>
+<path d="M90.3604,1496 H124.3604" stroke="#334155" stroke-width="1.5" marker-end="url(#m-triF)"/>
+<text x="148.3604" y="1500.5" font-size="11.5" fill="#1E293B" text-anchor="start">Extension</text>
+<path d="M217.4204,1496 H251.4204" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5" marker-end="url(#m-open)"/>
+<text x="261.4204" y="1500.5" font-size="11.5" fill="#1E293B" text-anchor="start">Dependency / «apply»</text>
+<rect x="392.92539999999997" y="1489" width="22" height="14" rx="3" fill="#EAF2FB" stroke="#2F5C8F" stroke-width="1.3"/>
+<text x="422.92539999999997" y="1500.5" font-size="11.5" fill="#1E293B" text-anchor="start">Platform stereotype</text>
+<rect x="544.8854" y="1489" width="22" height="14" rx="3" fill="#FFF3E2" stroke="#C26A00" stroke-width="1.3"/>
+<text x="574.8854" y="1500.5" font-size="11.5" fill="#1E293B" text-anchor="start">Accounting stereotype</text>
+<rect x="96" y="1513" width="22" height="14" rx="3" fill="#F4F6F9" stroke="#64748B" stroke-width="1.3"/>
+<text x="126" y="1524.5" font-size="11.5" fill="#1E293B" text-anchor="start">Metaclass / enumeration</text>
+<rect x="273.835" y="1513" width="22" height="14" rx="3" fill="#FFF9DD" stroke="#9A7400" stroke-width="1.3"/>
+<text x="303.835" y="1524.5" font-size="11.5" fill="#1E293B" text-anchor="start">Applied model element</text>
+<text x="32" y="42.0" font-size="23" fill="#0F2E4C" text-anchor="start" font-weight="bold">Profile Diagram — VertexERP UML Profile</text>
+<text x="32" y="64.0" font-size="13" fill="#5B6B7F" text-anchor="start">Vertex Commerce Inc.  ·  Accounting-Centered ERP built on EverShop 2.1.3</text>
+<line x1="32" y1="78" x2="918" y2="78" stroke="#CBD5E1" stroke-width="1.2"/>
+<line x1="32" y1="1533" x2="918" y2="1533" stroke="#E2E8F0" stroke-width="1"/>
+<text x="32" y="1552.0" font-size="11" fill="#5B6B7F" text-anchor="start">Basis: module layout of evershop/src/modules (route.json, middleware files, subscribers/&lt;event&gt;/, migration/Version-x.y.z.ts, graphql/types), accounting tables.</text>
+<path d="M300.0,195.5 L238.0,195.5" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-triF)"/>
+<path d="M300.0,292.5 L238.0,292.5" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-triF)"/>
+<path d="M300.0,397.5 L238.0,397.5" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-triF)"/>
+<path d="M570.0,386.0 L654.0,386.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" stroke-dasharray="6 4" marker-end="url(#m-open)"/>
+<path d="M300.0,510.5 L238.0,510.5" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-triF)"/>
+<path d="M300.0,607.5 L238.0,607.5" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-triF)"/>
+<path d="M300.0,696.5 L238.0,696.5" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-triF)"/>
+<path d="M570.0,696.5 L654.0,696.5" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" stroke-dasharray="6 4" marker-end="url(#m-open)"/>
+<path d="M300.0,817.5 L238.0,817.5" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-triF)"/>
+<path d="M570.0,806.0 L654.0,806.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" stroke-dasharray="6 4" marker-end="url(#m-open)"/>
+<path d="M570.0,851.0 L612.0,851.0 L612.0,958.5 L654.0,958.5" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" stroke-dasharray="6 4" marker-end="url(#m-open)"/>
+<path d="M300.0,1071.5 L238.0,1071.5" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-triF)"/>
+<path d="M570.0,1060.0 L654.0,1060.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" stroke-dasharray="6 4" marker-end="url(#m-open)"/>
+<path d="M860.0,1201.0 L860.0,1161.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" stroke-dasharray="6 4" marker-end="url(#m-open)"/>
+<rect x="44" y="167.5" width="180" height="56" rx="0" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+<rect x="44" y="167.5" width="180" height="45" rx="0" fill="#E2E8F0" stroke="#64748B" stroke-width="1.5"/>
+<rect x="44" y="264.5" width="180" height="56" rx="0" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+<rect x="44" y="264.5" width="180" height="45" rx="0" fill="#E2E8F0" stroke="#64748B" stroke-width="1.5"/>
+<rect x="44" y="369.5" width="180" height="56" rx="0" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+<rect x="44" y="369.5" width="180" height="45" rx="0" fill="#E2E8F0" stroke="#64748B" stroke-width="1.5"/>
+<rect x="44" y="482.5" width="180" height="56" rx="0" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+<rect x="44" y="482.5" width="180" height="45" rx="0" fill="#E2E8F0" stroke="#64748B" stroke-width="1.5"/>
+<rect x="44" y="579.5" width="180" height="56" rx="0" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+<rect x="44" y="579.5" width="180" height="45" rx="0" fill="#E2E8F0" stroke="#64748B" stroke-width="1.5"/>
+<rect x="44" y="661" width="180" height="462" rx="0" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+<rect x="44" y="661" width="180" height="45" rx="0" fill="#E2E8F0" stroke="#64748B" stroke-width="1.5"/>
+<rect x="300" y="152" width="270" height="87" fill="#FFFFFF" stroke="#2F5C8F" stroke-width="1.5"/>
+<rect x="300" y="152" width="270" height="45" fill="#D3E4F6" stroke="#2F5C8F" stroke-width="1.5"/>
+<rect x="300" y="257" width="270" height="71" fill="#FFFFFF" stroke="#2F5C8F" stroke-width="1.5"/>
+<rect x="300" y="257" width="270" height="45" fill="#D3E4F6" stroke="#2F5C8F" stroke-width="1.5"/>
+<rect x="300" y="346" width="270" height="103" fill="#FFFFFF" stroke="#2F5C8F" stroke-width="1.5"/>
+<rect x="300" y="346" width="270" height="45" fill="#D3E4F6" stroke="#2F5C8F" stroke-width="1.5"/>
+<rect x="654" y="346" width="250" height="87" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+<rect x="654" y="346" width="250" height="45" fill="#E2E8F0" stroke="#64748B" stroke-width="1.5"/>
+<rect x="300" y="467" width="270" height="87" fill="#FFFFFF" stroke="#2F5C8F" stroke-width="1.5"/>
+<rect x="300" y="467" width="270" height="45" fill="#D3E4F6" stroke="#2F5C8F" stroke-width="1.5"/>
+<rect x="300" y="572" width="270" height="71" fill="#FFFFFF" stroke="#2F5C8F" stroke-width="1.5"/>
+<rect x="300" y="572" width="270" height="45" fill="#D3E4F6" stroke="#2F5C8F" stroke-width="1.5"/>
+<rect x="300" y="661" width="270" height="71" fill="#FFFFFF" stroke="#2F5C8F" stroke-width="1.5"/>
+<rect x="300" y="661" width="270" height="45" fill="#D3E4F6" stroke="#2F5C8F" stroke-width="1.5"/>
+<rect x="654" y="661" width="250" height="87" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+<rect x="654" y="661" width="250" height="45" fill="#E2E8F0" stroke="#64748B" stroke-width="1.5"/>
+<rect x="300" y="766" width="270" height="103" fill="#FFFFFF" stroke="#C26A00" stroke-width="1.5"/>
+<rect x="300" y="766" width="270" height="45" fill="#FFE0B5" stroke="#C26A00" stroke-width="1.5"/>
+<rect x="654" y="766" width="250" height="135" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+<rect x="654" y="766" width="250" height="45" fill="#E2E8F0" stroke="#64748B" stroke-width="1.5"/>
+<rect x="654" y="915" width="250" height="87" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+<rect x="654" y="915" width="250" height="45" fill="#E2E8F0" stroke="#64748B" stroke-width="1.5"/>
+<rect x="300" y="1020" width="270" height="103" fill="#FFFFFF" stroke="#C26A00" stroke-width="1.5"/>
+<rect x="300" y="1020" width="270" height="45" fill="#FFE0B5" stroke="#C26A00" stroke-width="1.5"/>
+<rect x="654" y="1020" width="250" height="119" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+<rect x="654" y="1020" width="250" height="45" fill="#E2E8F0" stroke="#64748B" stroke-width="1.5"/>
+<rect x="40" y="1235" width="208" height="102" rx="0" fill="#FFFFFF" stroke="#9A7400" stroke-width="1.3"/>
+<rect x="262" y="1235" width="208" height="102" rx="0" fill="#FFFFFF" stroke="#9A7400" stroke-width="1.3"/>
+<rect x="484" y="1235" width="208" height="102" rx="0" fill="#FFFFFF" stroke="#9A7400" stroke-width="1.3"/>
+<rect x="706" y="1235" width="208" height="102" rx="0" fill="#FFFFFF" stroke="#9A7400" stroke-width="1.3"/>
+<rect x="40" y="1347" width="208" height="102" rx="0" fill="#FFFFFF" stroke="#9A7400" stroke-width="1.3"/>
+<rect x="262" y="1347" width="208" height="102" rx="0" fill="#FFFFFF" stroke="#9A7400" stroke-width="1.3"/>
+<rect x="484" y="1347" width="208" height="102" rx="0" fill="#FFFFFF" stroke="#9A7400" stroke-width="1.3"/>
+<rect x="706" y="1347" width="208" height="102" rx="0" fill="#FFFFFF" stroke="#9A7400" stroke-width="1.3"/>
+<text x="300" y="140.0" font-size="11" fill="#5B6B7F" text-anchor="start" font-style="italic">Stereotypes (tag definitions)</text>
+<text x="654" y="140.0" font-size="11" fill="#5B6B7F" text-anchor="start" font-style="italic">Enumerations</text>
+<text x="134" y="183.5" font-size="10.5" fill="#5B6B7F" text-anchor="middle" font-style="italic">«metaclass»</text>
+<text x="134" y="202.5" font-size="13.5" fill="#1E293B" text-anchor="middle" font-weight="bold">Package</text>
+<text x="134" y="280.5" font-size="10.5" fill="#5B6B7F" text-anchor="middle" font-style="italic">«metaclass»</text>
+<text x="134" y="299.5" font-size="13.5" fill="#1E293B" text-anchor="middle" font-weight="bold">Component</text>
+<text x="134" y="385.5" font-size="10.5" fill="#5B6B7F" text-anchor="middle" font-style="italic">«metaclass»</text>
+<text x="134" y="404.5" font-size="13.5" fill="#1E293B" text-anchor="middle" font-weight="bold">Interface</text>
+<text x="134" y="498.5" font-size="10.5" fill="#5B6B7F" text-anchor="middle" font-style="italic">«metaclass»</text>
+<text x="134" y="517.5" font-size="13.5" fill="#1E293B" text-anchor="middle" font-weight="bold">Operation</text>
+<text x="134" y="595.5" font-size="10.5" fill="#5B6B7F" text-anchor="middle" font-style="italic">«metaclass»</text>
+<text x="134" y="614.5" font-size="13.5" fill="#1E293B" text-anchor="middle" font-weight="bold">Artifact</text>
+<text x="134" y="677.0" font-size="10.5" fill="#5B6B7F" text-anchor="middle" font-style="italic">«metaclass»</text>
+<text x="134" y="696.0" font-size="13.5" fill="#1E293B" text-anchor="middle" font-weight="bold">Class</text>
+<text x="435" y="167.0" font-size="10.5" fill="#5B6B7F" text-anchor="middle" font-style="italic">«stereotype»</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiMyRjVDOEYiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItcGFja2FnZSIKPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0xMiAzbDggNC41bDAgOWwtOCA0LjVsLTggLTQuNWwwIC05bDggLTQuNSIgLz4KICA8cGF0aCBkPSJNMTIgMTJsOCAtNC41IiAvPgogIDxwYXRoIGQ9Ik0xMiAxMmwwIDkiIC8+CiAgPHBhdGggZD0iTTEyIDEybC04IC00LjUiIC8+CiAgPHBhdGggZD0iTTE2IDUuMjVsLTggNC41IiAvPgo8L3N2Zz4=" x="308" y="164.5" width="20" height="20"/>
+<text x="443" y="187.0" font-size="13.5" fill="#15304D" text-anchor="middle" font-weight="bold">Module</text>
+<text x="309" y="214.0" font-size="11.5" fill="#1E293B" text-anchor="start">moduleId : String</text>
+<text x="309" y="230.0" font-size="11.5" fill="#1E293B" text-anchor="start">isCustom : Boolean</text>
+<text x="435" y="272.0" font-size="10.5" fill="#5B6B7F" text-anchor="middle" font-style="italic">«stereotype»</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiMyRjVDOEYiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItdG9wb2xvZ3ktc3RhciIKPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik04IDE4YTIgMiAwIDEgMCAtNCAwYTIgMiAwIDAgMCA0IDB6IiAvPgogIDxwYXRoIGQ9Ik0yMCA2YTIgMiAwIDEgMCAtNCAwYTIgMiAwIDAgMCA0IDB6IiAvPgogIDxwYXRoIGQ9Ik04IDZhMiAyIDAgMSAwIC00IDBhMiAyIDAgMCAwIDQgMHoiIC8+CiAgPHBhdGggZD0iTTIwIDE4YTIgMiAwIDEgMCAtNCAwYTIgMiAwIDAgMCA0IDB6IiAvPgogIDxwYXRoIGQ9Ik0xNCAxMmEyIDIgMCAxIDAgLTQgMGEyIDIgMCAwIDAgNCAweiIgLz4KICA8cGF0aCBkPSJNNy41IDcuNWwzIDMiIC8+CiAgPHBhdGggZD0iTTcuNSAxNi41bDMgLTMiIC8+CiAgPHBhdGggZD0iTTEzLjUgMTMuNWwzIDMiIC8+CiAgPHBhdGggZD0iTTE2LjUgNy41bC0zIDMiIC8+Cjwvc3ZnPg==" x="308" y="269.5" width="20" height="20"/>
+<text x="443" y="292.0" font-size="13.5" fill="#15304D" text-anchor="middle" font-weight="bold">Subscriber</text>
+<text x="309" y="319.0" font-size="11.5" fill="#1E293B" text-anchor="start">eventName : String</text>
+<text x="435" y="361.0" font-size="10.5" fill="#5B6B7F" text-anchor="middle" font-style="italic">«stereotype»</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiMyRjVDOEYiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItcm91dGUiCj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMyAxOWEyIDIgMCAxIDAgNCAwYTIgMiAwIDAgMCAtNCAwIiAvPgogIDxwYXRoIGQ9Ik0xOSA3YTIgMiAwIDEgMCAwIC00YTIgMiAwIDAgMCAwIDR6IiAvPgogIDxwYXRoIGQ9Ik0xMSAxOWg1LjVhMy41IDMuNSAwIDAgMCAwIC03aC04YTMuNSAzLjUgMCAwIDEgMCAtN2g0LjUiIC8+Cjwvc3ZnPg==" x="308" y="358.5" width="20" height="20"/>
+<text x="443" y="381.0" font-size="13.5" fill="#15304D" text-anchor="middle" font-weight="bold">Route</text>
+<text x="309" y="408.0" font-size="11.5" fill="#1E293B" text-anchor="start">path : String</text>
+<text x="309" y="424.0" font-size="11.5" fill="#1E293B" text-anchor="start">methods : String[1..*]</text>
+<text x="309" y="440.0" font-size="11.5" fill="#1E293B" text-anchor="start">access : AccessKind</text>
+<text x="779" y="361.0" font-size="10.5" fill="#5B6B7F" text-anchor="middle" font-style="italic">«enumeration»</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiM0NzU1NjkiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItY2F0ZWdvcnkiCj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNNCA0aDZ2NmgtNnoiIC8+CiAgPHBhdGggZD0iTTE0IDRoNnY2aC02eiIgLz4KICA8cGF0aCBkPSJNNCAxNGg2djZoLTZ6IiAvPgogIDxwYXRoIGQ9Ik0xNyAxN20tMyAwYTMgMyAwIDEgMCA2IDBhMyAzIDAgMSAwIC02IDAiIC8+Cjwvc3ZnPg==" x="662" y="358.5" width="20" height="20"/>
+<text x="787" y="381.0" font-size="13.5" fill="#1E293B" text-anchor="middle" font-weight="bold">AccessKind</text>
+<text x="663" y="408.0" font-size="11.5" fill="#1E293B" text-anchor="start">public</text>
+<text x="663" y="424.0" font-size="11.5" fill="#1E293B" text-anchor="start">private</text>
+<text x="435" y="482.0" font-size="10.5" fill="#5B6B7F" text-anchor="middle" font-style="italic">«stereotype»</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiMyRjVDOEYiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItZmlsdGVyIgo+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTQgNGgxNnYyLjE3MmEyIDIgMCAwIDEgLS41ODYgMS40MTRsLTQuNDE0IDQuNDE0djdsLTYgMnYtOC41bC00LjQ4IC00LjkyOGEyIDIgMCAwIDEgLS41MiAtMS4zNDV2LTIuMjI3eiIgLz4KPC9zdmc+" x="308" y="479.5" width="20" height="20"/>
+<text x="443" y="502.0" font-size="13.5" fill="#15304D" text-anchor="middle" font-weight="bold">Middleware</text>
+<text x="309" y="529.0" font-size="11.5" fill="#1E293B" text-anchor="start">runsAfter : String[0..*]</text>
+<text x="309" y="545.0" font-size="11.5" fill="#1E293B" text-anchor="start">runsBefore : String[0..*]</text>
+<text x="435" y="587.0" font-size="10.5" fill="#5B6B7F" text-anchor="middle" font-style="italic">«stereotype»</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiMyRjVDOEYiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItZGF0YWJhc2UtY29nIgo+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTQgNmMwIDEuNjU3IDMuNTgyIDMgOCAzczggLTEuMzQzIDggLTNzLTMuNTgyIC0zIC04IC0zcy04IDEuMzQzIC04IDMiIC8+CiAgPHBhdGggZD0iTTQgNnY2YzAgMS42NTcgMy41ODIgMyA4IDNjLjIxIDAgLjQyIC0uMDAzIC42MjYgLS4wMSIgLz4KICA8cGF0aCBkPSJNMjAgMTEuNXYtNS41IiAvPgogIDxwYXRoIGQ9Ik00IDEydjZjMCAxLjY1NyAzLjU4MiAzIDggMyIgLz4KICA8cGF0aCBkPSJNMTkuMDAxIDE5bS0yIDBhMiAyIDAgMSAwIDQgMGEyIDIgMCAxIDAgLTQgMCIgLz4KICA8cGF0aCBkPSJNMTkuMDAxIDE1LjV2MS41IiAvPgogIDxwYXRoIGQ9Ik0xOS4wMDEgMjF2MS41IiAvPgogIDxwYXRoIGQ9Ik0yMi4wMzIgMTcuMjVsLTEuMjk5IC43NSIgLz4KICA8cGF0aCBkPSJNMTcuMjcgMjBsLTEuMyAuNzUiIC8+CiAgPHBhdGggZD0iTTE1Ljk3IDE3LjI1bDEuMyAuNzUiIC8+CiAgPHBhdGggZD0iTTIwLjczMyAyMGwxLjMgLjc1IiAvPgo8L3N2Zz4=" x="308" y="584.5" width="20" height="20"/>
+<text x="443" y="607.0" font-size="13.5" fill="#15304D" text-anchor="middle" font-weight="bold">Migration</text>
+<text x="309" y="634.0" font-size="11.5" fill="#1E293B" text-anchor="start">version : String</text>
+<text x="435" y="676.0" font-size="10.5" fill="#5B6B7F" text-anchor="middle" font-style="italic">«stereotype»</text>
+<image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48ZyBmaWxsPSIjRTQzNEFBIj48cGF0aCBkPSJNMTguMzkgOTYuODUybC00LjYtMi42NTdMNjUuMDQgNS40MzRsNC41OTcgMi42NTZ6bTAgMCIvPjxwYXRoIGQ9Ik0xMi43MzQgODcuMTA1SDExNS4yM3Y1LjMxSDEyLjczNHptMCAwIi8+PHBhdGggZD0iTTY2LjAzMSAxMTkuNjg4TDE0Ljc2NiA5MC4wOWwyLjY1Ni00LjYwMiA1MS4yNjYgMjkuNjAyem0wIDBNMTEwLjU2NiA0Mi41NDNMNTkuMzAxIDEyLjk0MWwyLjY1Ni00LjU5NyA1MS4yNjYgMjkuNTk3em0wIDAiLz48cGF0aCBkPSJNMTcuNDM0IDQyLjUyM2wtMi42NTctNC42MDEgNTEuMjctMjkuNTk4IDIuNjU2IDQuNTk4em0wIDAiLz48cGF0aCBkPSJNMTA5LjYyMSA5Ni44NTJMNTguMzc1IDguMDlsNC41OTgtMi42NTYgNTEuMjUgODguNzYxem0wIDBNMTYuOCAzNC4zOThoNS4zMTN2NTkuMjA0aC01LjMxMnptMCAwIi8+PHBhdGggZD0iTTEwNS44ODcgMzQuMzk4aDUuMzEydjU5LjIwNGgtNS4zMTJ6bTAgMCIvPjxwYXRoIGQ9Ik02NS4xMjkgMTE3LjQ0MWwtMi4zMi00LjAyIDQ0LjU4Ni0yNS43NDUgMi4zMiA0LjAyem0wIDAiLz48cGF0aCBkPSJNMTE4LjIzOCA5NS4zMjhjLTMuMDcgNS4zNDQtOS45MTggNy4xNjgtMTUuMjYxIDQuMDk4LTUuMzQ0LTMuMDc0LTcuMTY4LTkuOTIyLTQuMDk4LTE1LjI2NiAzLjA3NC01LjM0NCA5LjkyMi03LjE2OCAxNS4yNjYtNC4wOTcgNS4zNzUgMy4xMDUgNy4xOTkgOS45MjEgNC4wOTMgMTUuMjY1TTI5LjA5IDQzLjg0Yy0zLjA3NCA1LjM0NC05LjkyMiA3LjE2OC0xNS4yNjYgNC4wOTctNS4zNDQtMy4wNzQtNy4xNjgtOS45MjEtNC4wOTctMTUuMjY1IDMuMDc0LTUuMzQ0IDkuOTIxLTcuMTY4IDE1LjI2NS00LjA5OCA1LjM0NCAzLjEwNiA3LjE2OCA5LjkyMiA0LjA5OCAxNS4yNjZNOS43NjIgOTUuMzI4Yy0zLjA3NS01LjM0NC0xLjI1LTEyLjE2IDQuMDkzLTE1LjI2NiA1LjM0NC0zLjA3IDEyLjE2LTEuMjQ2IDE1LjI2NiA0LjA5OCAzLjA3IDUuMzQ0IDEuMjQ2IDEyLjE2LTQuMDk4IDE1LjI2Ni01LjM3NSAzLjA3LTEyLjE5MSAxLjI0Ni0xNS4yNjEtNC4wOThNOTguOTEgNDMuODRjLTMuMDctNS4zNDQtMS4yNDYtMTIuMTYgNC4wOTgtMTUuMjY2IDUuMzQ0LTMuMDcgMTIuMTYtMS4yNDYgMTUuMjY1IDQuMDk4IDMuMDcgNS4zNDQgMS4yNDcgMTIuMTYtNC4wOTcgMTUuMjY2LTUuMzQ0IDMuMDctMTIuMTkyIDEuMjQ2LTE1LjI2Ni00LjA5OE02NCAxMjYuNjU2YTExLjE1OCAxMS4xNTggMCAwMS0xMS4xNjgtMTEuMTY4QTExLjE1OCAxMS4xNTggMCAwMTY0IDEwNC4zMmExMS4xNTggMTEuMTU4IDAgMDExMS4xNjggMTEuMTY4YzAgNi4xNDUtNC45OTIgMTEuMTY4LTExLjE2OCAxMS4xNjhNNjQgMjMuNjhhMTEuMTU4IDExLjE1OCAwIDAxLTExLjE2OC0xMS4xNjhBMTEuMTU4IDExLjE1OCAwIDAxNjQgMS4zNDRhMTEuMTU4IDExLjE1OCAwIDAxMTEuMTY4IDExLjE2OEExMS4xNTggMTEuMTU4IDAgMDE2NCAyMy42OCIvPjwvZz48L3N2Zz4=" x="308" y="673.5" width="20" height="20"/>
+<text x="443" y="696.0" font-size="13.5" fill="#15304D" text-anchor="middle" font-weight="bold">GraphQLType</text>
+<text x="309" y="723.0" font-size="11.5" fill="#1E293B" text-anchor="start">schema : SchemaKind</text>
+<text x="779" y="676.0" font-size="10.5" fill="#5B6B7F" text-anchor="middle" font-style="italic">«enumeration»</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiM0NzU1NjkiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItY2F0ZWdvcnkiCj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNNCA0aDZ2NmgtNnoiIC8+CiAgPHBhdGggZD0iTTE0IDRoNnY2aC02eiIgLz4KICA8cGF0aCBkPSJNNCAxNGg2djZoLTZ6IiAvPgogIDxwYXRoIGQ9Ik0xNyAxN20tMyAwYTMgMyAwIDEgMCA2IDBhMyAzIDAgMSAwIC02IDAiIC8+Cjwvc3ZnPg==" x="662" y="673.5" width="20" height="20"/>
+<text x="787" y="696.0" font-size="13.5" fill="#1E293B" text-anchor="middle" font-weight="bold">SchemaKind</text>
+<text x="663" y="723.0" font-size="11.5" fill="#1E293B" text-anchor="start">admin</text>
+<text x="663" y="739.0" font-size="11.5" fill="#1E293B" text-anchor="start">storefront</text>
+<text x="435" y="781.0" font-size="10.5" fill="#5B6B7F" text-anchor="middle" font-style="italic">«stereotype»</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiNDMjZBMDAiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItYm9vayIKPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0zIDE5YTkgOSAwIDAgMSA5IDBhOSA5IDAgMCAxIDkgMCIgLz4KICA8cGF0aCBkPSJNMyA2YTkgOSAwIDAgMSA5IDBhOSA5IDAgMCAxIDkgMCIgLz4KICA8cGF0aCBkPSJNMyA2bDAgMTMiIC8+CiAgPHBhdGggZD0iTTEyIDZsMCAxMyIgLz4KICA8cGF0aCBkPSJNMjEgNmwwIDEzIiAvPgo8L3N2Zz4=" x="308" y="778.5" width="20" height="20"/>
+<text x="443" y="801.0" font-size="13.5" fill="#4F2C00" text-anchor="middle" font-weight="bold">LedgerAccount</text>
+<text x="309" y="828.0" font-size="11.5" fill="#1E293B" text-anchor="start">code : String</text>
+<text x="309" y="844.0" font-size="11.5" fill="#1E293B" text-anchor="start">accountType : AccountType</text>
+<text x="309" y="860.0" font-size="11.5" fill="#1E293B" text-anchor="start">normalBalance : NormalBalance</text>
+<text x="779" y="781.0" font-size="10.5" fill="#5B6B7F" text-anchor="middle" font-style="italic">«enumeration»</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiM0NzU1NjkiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItY2F0ZWdvcnkiCj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNNCA0aDZ2NmgtNnoiIC8+CiAgPHBhdGggZD0iTTE0IDRoNnY2aC02eiIgLz4KICA8cGF0aCBkPSJNNCAxNGg2djZoLTZ6IiAvPgogIDxwYXRoIGQ9Ik0xNyAxN20tMyAwYTMgMyAwIDEgMCA2IDBhMyAzIDAgMSAwIC02IDAiIC8+Cjwvc3ZnPg==" x="662" y="778.5" width="20" height="20"/>
+<text x="787" y="801.0" font-size="13.5" fill="#1E293B" text-anchor="middle" font-weight="bold">AccountType</text>
+<text x="663" y="828.0" font-size="11.5" fill="#1E293B" text-anchor="start">asset</text>
+<text x="663" y="844.0" font-size="11.5" fill="#1E293B" text-anchor="start">liability</text>
+<text x="663" y="860.0" font-size="11.5" fill="#1E293B" text-anchor="start">equity</text>
+<text x="663" y="876.0" font-size="11.5" fill="#1E293B" text-anchor="start">revenue</text>
+<text x="663" y="892.0" font-size="11.5" fill="#1E293B" text-anchor="start">expense</text>
+<text x="779" y="930.0" font-size="10.5" fill="#5B6B7F" text-anchor="middle" font-style="italic">«enumeration»</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiM0NzU1NjkiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItY2F0ZWdvcnkiCj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNNCA0aDZ2NmgtNnoiIC8+CiAgPHBhdGggZD0iTTE0IDRoNnY2aC02eiIgLz4KICA8cGF0aCBkPSJNNCAxNGg2djZoLTZ6IiAvPgogIDxwYXRoIGQ9Ik0xNyAxN20tMyAwYTMgMyAwIDEgMCA2IDBhMyAzIDAgMSAwIC02IDAiIC8+Cjwvc3ZnPg==" x="662" y="927.5" width="20" height="20"/>
+<text x="787" y="950.0" font-size="13.5" fill="#1E293B" text-anchor="middle" font-weight="bold">NormalBalance</text>
+<text x="663" y="977.0" font-size="11.5" fill="#1E293B" text-anchor="start">debit</text>
+<text x="663" y="993.0" font-size="11.5" fill="#1E293B" text-anchor="start">credit</text>
+<text x="435" y="1035.0" font-size="10.5" fill="#5B6B7F" text-anchor="middle" font-style="italic">«stereotype»</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiNDMjZBMDAiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItYm9sdCIKPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0xMyAzbDAgN2w2IDBsLTggMTFsMCAtN2wtNiAwbDggLTExIiAvPgo8L3N2Zz4=" x="308" y="1032.5" width="20" height="20"/>
+<text x="443" y="1055.0" font-size="13.5" fill="#4F2C00" text-anchor="middle" font-weight="bold">AutoPosted</text>
+<text x="309" y="1082.0" font-size="11.5" fill="#1E293B" text-anchor="start">sourceType : String</text>
+<text x="309" y="1098.0" font-size="11.5" fill="#1E293B" text-anchor="start">sourceId : String</text>
+<text x="309" y="1114.0" font-size="11.5" fill="#1E293B" text-anchor="start">sourceEvent : SourceEventKind</text>
+<text x="779" y="1035.0" font-size="10.5" fill="#5B6B7F" text-anchor="middle" font-style="italic">«enumeration»</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiM0NzU1NjkiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItY2F0ZWdvcnkiCj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNNCA0aDZ2NmgtNnoiIC8+CiAgPHBhdGggZD0iTTE0IDRoNnY2aC02eiIgLz4KICA8cGF0aCBkPSJNNCAxNGg2djZoLTZ6IiAvPgogIDxwYXRoIGQ9Ik0xNyAxN20tMyAwYTMgMyAwIDEgMCA2IDBhMyAzIDAgMSAwIC02IDAiIC8+Cjwvc3ZnPg==" x="662" y="1032.5" width="20" height="20"/>
+<text x="787" y="1055.0" font-size="13.5" fill="#1E293B" text-anchor="middle" font-weight="bold">SourceEventKind</text>
+<text x="663" y="1082.0" font-size="11.5" fill="#1E293B" text-anchor="start">sale</text>
+<text x="663" y="1098.0" font-size="11.5" fill="#1E293B" text-anchor="start">payment</text>
+<text x="663" y="1114.0" font-size="11.5" fill="#1E293B" text-anchor="start">refund</text>
+<text x="663" y="1130.0" font-size="11.5" fill="#1E293B" text-anchor="start">cancel</text>
+<rect x="205.0" y="175.0" width="64.1" height="16.6" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="237" y="187.5" font-size="10.5" fill="#1E293B" text-anchor="middle" font-style="italic">«extension»</text>
+<rect x="868.0" y="1176.0" width="45.3" height="17.3" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="872" y="1189.0" font-size="11" fill="#1E293B" text-anchor="start" font-style="italic">«apply»</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiM5QTc0MDAiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItcGFja2FnZSIKPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0xMiAzbDggNC41bDAgOWwtOCA0LjVsLTggLTQuNWwwIC05bDggLTQuNSIgLz4KICA8cGF0aCBkPSJNMTIgMTJsOCAtNC41IiAvPgogIDxwYXRoIGQ9Ik0xMiAxMmwwIDkiIC8+CiAgPHBhdGggZD0iTTEyIDEybC04IC00LjUiIC8+CiAgPHBhdGggZD0iTTE2IDUuMjVsLTggNC41IiAvPgo8L3N2Zz4=" x="48" y="1242" width="16" height="16"/>
+<text x="70" y="1255.0" font-size="10.5" fill="#5B6B7F" text-anchor="start" font-style="italic">«Module»</text>
+<text x="48" y="1273.0" font-size="11.5" fill="#433200" text-anchor="start" font-weight="bold">accounting</text>
+<text x="48" y="1291.0" font-size="10" fill="#334155" text-anchor="start" font-family="Consolas, monospace">moduleId = &quot;accounting&quot;</text>
+<text x="48" y="1304.5" font-size="10" fill="#334155" text-anchor="start" font-family="Consolas, monospace">isCustom = true</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiM5QTc0MDAiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItdG9wb2xvZ3ktc3RhciIKPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik04IDE4YTIgMiAwIDEgMCAtNCAwYTIgMiAwIDAgMCA0IDB6IiAvPgogIDxwYXRoIGQ9Ik0yMCA2YTIgMiAwIDEgMCAtNCAwYTIgMiAwIDAgMCA0IDB6IiAvPgogIDxwYXRoIGQ9Ik04IDZhMiAyIDAgMSAwIC00IDBhMiAyIDAgMCAwIDQgMHoiIC8+CiAgPHBhdGggZD0iTTIwIDE4YTIgMiAwIDEgMCAtNCAwYTIgMiAwIDAgMCA0IDB6IiAvPgogIDxwYXRoIGQ9Ik0xNCAxMmEyIDIgMCAxIDAgLTQgMGEyIDIgMCAwIDAgNCAweiIgLz4KICA8cGF0aCBkPSJNNy41IDcuNWwzIDMiIC8+CiAgPHBhdGggZD0iTTcuNSAxNi41bDMgLTMiIC8+CiAgPHBhdGggZD0iTTEzLjUgMTMuNWwzIDMiIC8+CiAgPHBhdGggZD0iTTE2LjUgNy41bC0zIDMiIC8+Cjwvc3ZnPg==" x="270" y="1242" width="16" height="16"/>
+<text x="292" y="1255.0" font-size="10.5" fill="#5B6B7F" text-anchor="start" font-style="italic">«Subscriber»</text>
+<text x="270" y="1273.0" font-size="11.5" fill="#433200" text-anchor="start" font-weight="bold">postSalesEntry</text>
+<text x="270" y="1291.0" font-size="10" fill="#334155" text-anchor="start" font-family="Consolas, monospace">eventName = &quot;order_placed&quot;</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiM5QTc0MDAiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItcm91dGUiCj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMyAxOWEyIDIgMCAxIDAgNCAwYTIgMiAwIDAgMCAtNCAwIiAvPgogIDxwYXRoIGQ9Ik0xOSA3YTIgMiAwIDEgMCAwIC00YTIgMiAwIDAgMCAwIDR6IiAvPgogIDxwYXRoIGQ9Ik0xMSAxOWg1LjVhMy41IDMuNSAwIDAgMCAwIC03aC04YTMuNSAzLjUgMCAwIDEgMCAtN2g0LjUiIC8+Cjwvc3ZnPg==" x="492" y="1242" width="16" height="16"/>
+<text x="514" y="1255.0" font-size="10.5" fill="#5B6B7F" text-anchor="start" font-style="italic">«Route»</text>
+<text x="492" y="1273.0" font-size="11.5" fill="#433200" text-anchor="start" font-weight="bold">createAccountingJournal</text>
+<text x="492" y="1291.0" font-size="10" fill="#334155" text-anchor="start" font-family="Consolas, monospace">path = &quot;/accounting/</text>
+<text x="492" y="1304.5" font-size="10" fill="#334155" text-anchor="start" font-family="Consolas, monospace">  journal-entries&quot;</text>
+<text x="492" y="1318.0" font-size="10" fill="#334155" text-anchor="start" font-family="Consolas, monospace">methods = [POST]</text>
+<text x="492" y="1331.5" font-size="10" fill="#334155" text-anchor="start" font-family="Consolas, monospace">access = private</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiM5QTc0MDAiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItZmlsdGVyIgo+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTQgNGgxNnYyLjE3MmEyIDIgMCAwIDEgLS41ODYgMS40MTRsLTQuNDE0IDQuNDE0djdsLTYgMnYtOC41bC00LjQ4IC00LjkyOGEyIDIgMCAwIDEgLS41MiAtMS4zNDV2LTIuMjI3eiIgLz4KPC9zdmc+" x="714" y="1242" width="16" height="16"/>
+<text x="736" y="1255.0" font-size="10.5" fill="#5B6B7F" text-anchor="start" font-style="italic">«Middleware»</text>
+<text x="714" y="1273.0" font-size="11.5" fill="#433200" text-anchor="start" font-weight="bold">bodyParser</text>
+<text x="714" y="1291.0" font-size="10" fill="#334155" text-anchor="start" font-family="Consolas, monospace">runsAfter = [context]</text>
+<text x="714" y="1304.5" font-size="10" fill="#334155" text-anchor="start" font-family="Consolas, monospace">runsBefore = [auth]</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiM5QTc0MDAiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItZGF0YWJhc2UtY29nIgo+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTQgNmMwIDEuNjU3IDMuNTgyIDMgOCAzczggLTEuMzQzIDggLTNzLTMuNTgyIC0zIC04IC0zcy04IDEuMzQzIC04IDMiIC8+CiAgPHBhdGggZD0iTTQgNnY2YzAgMS42NTcgMy41ODIgMyA4IDNjLjIxIDAgLjQyIC0uMDAzIC42MjYgLS4wMSIgLz4KICA8cGF0aCBkPSJNMjAgMTEuNXYtNS41IiAvPgogIDxwYXRoIGQ9Ik00IDEydjZjMCAxLjY1NyAzLjU4MiAzIDggMyIgLz4KICA8cGF0aCBkPSJNMTkuMDAxIDE5bS0yIDBhMiAyIDAgMSAwIDQgMGEyIDIgMCAxIDAgLTQgMCIgLz4KICA8cGF0aCBkPSJNMTkuMDAxIDE1LjV2MS41IiAvPgogIDxwYXRoIGQ9Ik0xOS4wMDEgMjF2MS41IiAvPgogIDxwYXRoIGQ9Ik0yMi4wMzIgMTcuMjVsLTEuMjk5IC43NSIgLz4KICA8cGF0aCBkPSJNMTcuMjcgMjBsLTEuMyAuNzUiIC8+CiAgPHBhdGggZD0iTTE1Ljk3IDE3LjI1bDEuMyAuNzUiIC8+CiAgPHBhdGggZD0iTTIwLjczMyAyMGwxLjMgLjc1IiAvPgo8L3N2Zz4=" x="48" y="1354" width="16" height="16"/>
+<text x="70" y="1367.0" font-size="10.5" fill="#5B6B7F" text-anchor="start" font-style="italic">«Migration»</text>
+<text x="48" y="1385.0" font-size="11.5" fill="#433200" text-anchor="start" font-weight="bold">Version-1.0.1</text>
+<text x="48" y="1403.0" font-size="10" fill="#334155" text-anchor="start" font-family="Consolas, monospace">version = &quot;1.0.1&quot;</text>
+<image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48ZyBmaWxsPSIjRTQzNEFBIj48cGF0aCBkPSJNMTguMzkgOTYuODUybC00LjYtMi42NTdMNjUuMDQgNS40MzRsNC41OTcgMi42NTZ6bTAgMCIvPjxwYXRoIGQ9Ik0xMi43MzQgODcuMTA1SDExNS4yM3Y1LjMxSDEyLjczNHptMCAwIi8+PHBhdGggZD0iTTY2LjAzMSAxMTkuNjg4TDE0Ljc2NiA5MC4wOWwyLjY1Ni00LjYwMiA1MS4yNjYgMjkuNjAyem0wIDBNMTEwLjU2NiA0Mi41NDNMNTkuMzAxIDEyLjk0MWwyLjY1Ni00LjU5NyA1MS4yNjYgMjkuNTk3em0wIDAiLz48cGF0aCBkPSJNMTcuNDM0IDQyLjUyM2wtMi42NTctNC42MDEgNTEuMjctMjkuNTk4IDIuNjU2IDQuNTk4em0wIDAiLz48cGF0aCBkPSJNMTA5LjYyMSA5Ni44NTJMNTguMzc1IDguMDlsNC41OTgtMi42NTYgNTEuMjUgODguNzYxem0wIDBNMTYuOCAzNC4zOThoNS4zMTN2NTkuMjA0aC01LjMxMnptMCAwIi8+PHBhdGggZD0iTTEwNS44ODcgMzQuMzk4aDUuMzEydjU5LjIwNGgtNS4zMTJ6bTAgMCIvPjxwYXRoIGQ9Ik02NS4xMjkgMTE3LjQ0MWwtMi4zMi00LjAyIDQ0LjU4Ni0yNS43NDUgMi4zMiA0LjAyem0wIDAiLz48cGF0aCBkPSJNMTE4LjIzOCA5NS4zMjhjLTMuMDcgNS4zNDQtOS45MTggNy4xNjgtMTUuMjYxIDQuMDk4LTUuMzQ0LTMuMDc0LTcuMTY4LTkuOTIyLTQuMDk4LTE1LjI2NiAzLjA3NC01LjM0NCA5LjkyMi03LjE2OCAxNS4yNjYtNC4wOTcgNS4zNzUgMy4xMDUgNy4xOTkgOS45MjEgNC4wOTMgMTUuMjY1TTI5LjA5IDQzLjg0Yy0zLjA3NCA1LjM0NC05LjkyMiA3LjE2OC0xNS4yNjYgNC4wOTctNS4zNDQtMy4wNzQtNy4xNjgtOS45MjEtNC4wOTctMTUuMjY1IDMuMDc0LTUuMzQ0IDkuOTIxLTcuMTY4IDE1LjI2NS00LjA5OCA1LjM0NCAzLjEwNiA3LjE2OCA5LjkyMiA0LjA5OCAxNS4yNjZNOS43NjIgOTUuMzI4Yy0zLjA3NS01LjM0NC0xLjI1LTEyLjE2IDQuMDkzLTE1LjI2NiA1LjM0NC0zLjA3IDEyLjE2LTEuMjQ2IDE1LjI2NiA0LjA5OCAzLjA3IDUuMzQ0IDEuMjQ2IDEyLjE2LTQuMDk4IDE1LjI2Ni01LjM3NSAzLjA3LTEyLjE5MSAxLjI0Ni0xNS4yNjEtNC4wOThNOTguOTEgNDMuODRjLTMuMDctNS4zNDQtMS4yNDYtMTIuMTYgNC4wOTgtMTUuMjY2IDUuMzQ0LTMuMDcgMTIuMTYtMS4yNDYgMTUuMjY1IDQuMDk4IDMuMDcgNS4zNDQgMS4yNDcgMTIuMTYtNC4wOTcgMTUuMjY2LTUuMzQ0IDMuMDctMTIuMTkyIDEuMjQ2LTE1LjI2Ni00LjA5OE02NCAxMjYuNjU2YTExLjE1OCAxMS4xNTggMCAwMS0xMS4xNjgtMTEuMTY4QTExLjE1OCAxMS4xNTggMCAwMTY0IDEwNC4zMmExMS4xNTggMTEuMTU4IDAgMDExMS4xNjggMTEuMTY4YzAgNi4xNDUtNC45OTIgMTEuMTY4LTExLjE2OCAxMS4xNjhNNjQgMjMuNjhhMTEuMTU4IDExLjE1OCAwIDAxLTExLjE2OC0xMS4xNjhBMTEuMTU4IDExLjE1OCAwIDAxNjQgMS4zNDRhMTEuMTU4IDExLjE1OCAwIDAxMTEuMTY4IDExLjE2OEExMS4xNTggMTEuMTU4IDAgMDE2NCAyMy42OCIvPjwvZz48L3N2Zz4=" x="270" y="1354" width="16" height="16"/>
+<text x="292" y="1367.0" font-size="10.5" fill="#5B6B7F" text-anchor="start" font-style="italic">«GraphQLType»</text>
+<text x="270" y="1385.0" font-size="11.5" fill="#433200" text-anchor="start" font-weight="bold">AccountingAccount</text>
+<text x="270" y="1403.0" font-size="10" fill="#334155" text-anchor="start" font-family="Consolas, monospace">schema = admin</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiM5QTc0MDAiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItYm9vayIKPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0zIDE5YTkgOSAwIDAgMSA5IDBhOSA5IDAgMCAxIDkgMCIgLz4KICA8cGF0aCBkPSJNMyA2YTkgOSAwIDAgMSA5IDBhOSA5IDAgMCAxIDkgMCIgLz4KICA8cGF0aCBkPSJNMyA2bDAgMTMiIC8+CiAgPHBhdGggZD0iTTEyIDZsMCAxMyIgLz4KICA8cGF0aCBkPSJNMjEgNmwwIDEzIiAvPgo8L3N2Zz4=" x="492" y="1354" width="16" height="16"/>
+<text x="514" y="1367.0" font-size="10.5" fill="#5B6B7F" text-anchor="start" font-style="italic">«LedgerAccount»</text>
+<text x="492" y="1385.0" font-size="11.5" fill="#433200" text-anchor="start" font-weight="bold">1100 Accounts Receivable</text>
+<text x="492" y="1403.0" font-size="10" fill="#334155" text-anchor="start" font-family="Consolas, monospace">accountType = asset</text>
+<text x="492" y="1416.5" font-size="10" fill="#334155" text-anchor="start" font-family="Consolas, monospace">normalBalance = debit</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiM5QTc0MDAiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItYm9sdCIKPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0xMyAzbDAgN2w2IDBsLTggMTFsMCAtN2wtNiAwbDggLTExIiAvPgo8L3N2Zz4=" x="714" y="1354" width="16" height="16"/>
+<text x="736" y="1367.0" font-size="10.5" fill="#5B6B7F" text-anchor="start" font-style="italic">«AutoPosted»</text>
+<text x="714" y="1385.0" font-size="11.5" fill="#433200" text-anchor="start" font-weight="bold">JE-000001</text>
+<text x="714" y="1403.0" font-size="10" fill="#334155" text-anchor="start" font-family="Consolas, monospace">sourceType = &quot;order&quot;</text>
+<text x="714" y="1416.5" font-size="10" fill="#334155" text-anchor="start" font-family="Consolas, monospace">sourceEvent = sale</text>
+</svg>

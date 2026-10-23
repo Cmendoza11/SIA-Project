@@ -1,0 +1,220 @@
+<meta charset="utf-8">
+<title>Vertex Commerce Inc. — Part 3 &amp; Part 4 Tables</title>
+<style>
+  body { font-family: Calibri, Arial, sans-serif; font-size: 11pt; color: #000; margin: 24px; }
+  h2 { font-size: 14pt; margin: 24px 0 6px; }
+  h3 { font-size: 12pt; margin: 18px 0 6px; }
+  p  { margin: 0 0 10px; }
+  table { border-collapse: collapse; width: 100%; margin-bottom: 18px; }
+  th, td { border: 1px solid #000; padding: 4px 6px; vertical-align: top; font-size: 10pt; text-align: left; }
+  th { background: #D9D9D9; font-weight: bold; }
+  .id { width: 5%; font-weight: bold; }
+  .area { width: 15%; }
+  .desc { width: 32%; }
+  .imp { width: 24%; }
+  .mit { width: 24%; }
+  .g1 { width: 16%; } .g2 { width: 22%; } .g3 { width: 22%; } .g4 { width: 20%; } .g5 { width: 20%; }
+</style>
+
+<h2>Part 3: Pain Point Identification</h2>
+<p>The AS-IS diagram should be annotated with numbered placeholders such as P1, P2, P3, etc., at points where problems occur.</p>
+
+<table>
+  <tr>
+    <th class="id">ID</th>
+    <th class="area">Process Area</th>
+    <th class="desc">Pain Point Description</th>
+    <th class="imp">Business Impact</th>
+    <th class="mit">Current Mitigation</th>
+  </tr>
+  <tr>
+    <td>P1</td>
+    <td>Catalog</td>
+    <td>Products are created one at a time in the admin panel; there is no bulk import.</td>
+    <td>Delays in publishing new stock and additional encoding work</td>
+    <td>Merchandisers encode on overtime and publish the assortment in batches.</td>
+  </tr>
+  <tr>
+    <td>P2</td>
+    <td>Product Images</td>
+    <td>Product images are stored on the application server with no cloud storage.</td>
+    <td>Slow page loading and risk of losing product images</td>
+    <td>IT copies the image folder to a shared drive weekly.</td>
+  </tr>
+  <tr>
+    <td>P3</td>
+    <td>Inventory</td>
+    <td>Stock is a single quantity per product with no separate count per warehouse.</td>
+    <td>Overselling and incorrect stock allocation</td>
+    <td>Warehouse keeps a per-site stock spreadsheet and lowers the online quantity.</td>
+  </tr>
+  <tr>
+    <td>P4</td>
+    <td>Procurement</td>
+    <td>There is no supplier or purchase order function in the system.</td>
+    <td>Stockouts on fast-moving items and excess slow-moving stock</td>
+    <td>Inventory Supervisor conducts a weekly manual reorder review.</td>
+  </tr>
+  <tr>
+    <td>P5</td>
+    <td>Sales Channels</td>
+    <td>Marketplace orders and stock are managed outside the system.</td>
+    <td>Duplicate selling and inconsistent sales figures</td>
+    <td>Customer Service encodes marketplace orders daily and adjusts stock per account.</td>
+  </tr>
+  <tr>
+    <td>P6</td>
+    <td>Customer Records</td>
+    <td>Guest checkout orders are not linked to a customer account.</td>
+    <td>Repeat customers are counted as new customers</td>
+    <td>Customer Service matches orders by email address when requested.</td>
+  </tr>
+  <tr>
+    <td>P7</td>
+    <td>Checkout</td>
+    <td>No reminder is sent when a customer abandons the shopping cart.</td>
+    <td>Lost sales that cannot be measured</td>
+    <td>None. Marketing runs general advertisements instead.</td>
+  </tr>
+  <tr>
+    <td>P8</td>
+    <td>Payment (COD)</td>
+    <td>Cash on Delivery orders remain unpaid in the system until manually marked as paid.</td>
+    <td>Delayed recording of collections and payment disputes</td>
+    <td>Finance checks the daily rider remittance sheet before marking orders paid.</td>
+  </tr>
+  <tr>
+    <td>P9</td>
+    <td>Payment Reconciliation</td>
+    <td>Payment gateway payouts are not automatically matched to the orders.</td>
+    <td>Additional processing time and unmatched transactions</td>
+    <td>Finance matches payouts to orders manually in a spreadsheet.</td>
+  </tr>
+  <tr>
+    <td>P10</td>
+    <td>Fulfillment</td>
+    <td>There is no order status between Paid and Shipped for picking and packing.</td>
+    <td>No visibility of order progress inside the warehouse</td>
+    <td>Warehouse uses a picking spreadsheet and a status whiteboard.</td>
+  </tr>
+  <tr>
+    <td>P11</td>
+    <td>Shipping</td>
+    <td>The couriers actually used by the company are not registered in the system.</td>
+    <td>Tracking links do not work and tracking numbers are encoded twice</td>
+    <td>Customer Service sends the correct tracking link to the customer manually.</td>
+  </tr>
+  <tr>
+    <td>P12</td>
+    <td>Returns and Refunds</td>
+    <td>There is no returns or refund function in the system.</td>
+    <td>Refunds and returned stock have no system record</td>
+    <td>Customer Service maintains a returns log spreadsheet.</td>
+  </tr>
+  <tr>
+    <td>P13</td>
+    <td>Customer Notification</td>
+    <td>Only three email notifications are configured and there is no SMS notification.</td>
+    <td>High volume of order status inquiries</td>
+    <td>Customer Service messages customers manually upon dispatch.</td>
+  </tr>
+  <tr>
+    <td>P14</td>
+    <td>Reporting</td>
+    <td>Sales and financial reports are prepared manually from several sources.</td>
+    <td>Time-consuming reporting and inconsistent figures</td>
+    <td>Finance reconciles all sources before closing the books.</td>
+  </tr>
+</table>
+
+<h2>Part 4: GAP Analysis Table</h2>
+
+<h3>Product and Catalog Management</h3>
+<table>
+  <tr><th class="g1">Process Area</th><th class="g2">Current State (As-Is)</th><th class="g3">Desired State (To-Be)</th><th class="g4">GAP Identified</th><th class="g5">Risk / Impact</th></tr>
+  <tr><td>Product Creation (P1)</td><td>Products are encoded one at a time.</td><td>Products are uploaded in bulk from a supplier file.</td><td>No bulk import function.</td><td>Delayed product listing.</td></tr>
+  <tr><td>Product Images (P2)</td><td>Images stored on the application server.</td><td>Images stored in cloud storage and delivered faster.</td><td>No cloud storage configured.</td><td>Slow pages and possible data loss.</td></tr>
+  <tr><td>Pricing Updates</td><td>Prices edited per product.</td><td>Prices updated in bulk per category or supplier.</td><td>No bulk editing.</td><td>Selling at incorrect margin.</td></tr>
+  <tr><td>Content Quality</td><td>Merchandiser checks each product page manually.</td><td>System checks required fields before publishing.</td><td>No validation before publishing.</td><td>Incomplete product information.</td></tr>
+</table>
+
+<h3>Inventory Management and Procurement</h3>
+<table>
+  <tr><th class="g1">Process Area</th><th class="g2">Current State (As-Is)</th><th class="g3">Desired State (To-Be)</th><th class="g4">GAP Identified</th><th class="g5">Risk / Impact</th></tr>
+  <tr><td>Stock Records (P3)</td><td>One stock quantity for the whole company.</td><td>Stock recorded per warehouse.</td><td>No warehouse-level inventory.</td><td>Overselling and wrong allocation.</td></tr>
+  <tr><td>Stock Accuracy</td><td>Physical count compared manually.</td><td>Stock count recorded with variance report.</td><td>No stock adjustment workflow.</td><td>Inaccurate inventory records.</td></tr>
+  <tr><td>Replenishment (P4)</td><td>Weekly manual review of the stock file.</td><td>Automatic low-stock alerts.</td><td>No reorder point function.</td><td>Stockouts on best-selling items.</td></tr>
+  <tr><td>Purchase Orders (P4)</td><td>Purchase orders sent through email.</td><td>Purchase orders recorded and monitored in the system.</td><td>No supplier or purchase order module.</td><td>No supplier history or receiving record.</td></tr>
+</table>
+
+<h3>Sales Channels</h3>
+<table>
+  <tr><th class="g1">Process Area</th><th class="g2">Current State (As-Is)</th><th class="g3">Desired State (To-Be)</th><th class="g4">GAP Identified</th><th class="g5">Risk / Impact</th></tr>
+  <tr><td>Channel Stock (P5)</td><td>Stock maintained separately per marketplace.</td><td>One stock pool shared by all channels.</td><td>No channel integration.</td><td>Duplicate selling and cancellations.</td></tr>
+  <tr><td>Channel Orders (P5)</td><td>Marketplace orders encoded manually.</td><td>All orders appear in one order list.</td><td>No order synchronization.</td><td>Missed and delayed orders.</td></tr>
+  <tr><td>Campaign Setup</td><td>The same promotion created in every channel.</td><td>Campaign created once and applied per channel.</td><td>Promotion applies to the webstore only.</td><td>Inconsistent pricing across channels.</td></tr>
+  <tr><td>Channel Reporting</td><td>Results combined manually after the campaign.</td><td>One sales report covering all channels.</td><td>No consolidated reporting.</td><td>Incomplete basis for decisions.</td></tr>
+</table>
+
+<h3>Customer and Account Management</h3>
+<table>
+  <tr><th class="g1">Process Area</th><th class="g2">Current State (As-Is)</th><th class="g3">Desired State (To-Be)</th><th class="g4">GAP Identified</th><th class="g5">Risk / Impact</th></tr>
+  <tr><td>Guest Orders (P6)</td><td>Guest orders recorded by email address only.</td><td>Guest orders linked to the account upon registration.</td><td>No account linking.</td><td>Customer history cannot be tracked.</td></tr>
+  <tr><td>Customer Profile</td><td>Basic name, email, and address only.</td><td>Profile includes complete purchase history.</td><td>Limited customer information.</td><td>No basis for customer programs.</td></tr>
+  <tr><td>Account Adoption</td><td>Most customers check out as guests.</td><td>Customers are encouraged to register.</td><td>No registration incentive.</td><td>Customer base remains unidentified.</td></tr>
+  <tr><td>Data Privacy</td><td>Customer data stored with admin access.</td><td>Documented retention and access policy.</td><td>No retention policy.</td><td>Data privacy compliance risk.</td></tr>
+</table>
+
+<h3>Order Placement and Checkout</h3>
+<table>
+  <tr><th class="g1">Process Area</th><th class="g2">Current State (As-Is)</th><th class="g3">Desired State (To-Be)</th><th class="g4">GAP Identified</th><th class="g5">Risk / Impact</th></tr>
+  <tr><td>Checkout Process</td><td>Fully automated from cart to order confirmation.</td><td>Retained, with faster page loading.</td><td>Slow loading of product images.</td><td>Customers leaving the checkout page.</td></tr>
+  <tr><td>Abandoned Carts (P7)</td><td>No action is taken on abandoned carts.</td><td>Reminder sent automatically after a set period.</td><td>No cart reminder function.</td><td>Lost sales opportunities.</td></tr>
+  <tr><td>Stock Reservation</td><td>Stock deducted from one national quantity.</td><td>Stock reserved from the assigned warehouse.</td><td>No warehouse-level reservation.</td><td>Orders that cannot be fulfilled.</td></tr>
+  <tr><td>Shipping Options</td><td>Fixed shipping methods only.</td><td>Shipping rate and coverage shown per address.</td><td>No courier rate checking.</td><td>Undeliverable orders accepted.</td></tr>
+</table>
+
+<h3>Payment Processing</h3>
+<table>
+  <tr><th class="g1">Process Area</th><th class="g2">Current State (As-Is)</th><th class="g3">Desired State (To-Be)</th><th class="g4">GAP Identified</th><th class="g5">Risk / Impact</th></tr>
+  <tr><td>Online Payment</td><td>Payment status updated automatically.</td><td>Retained, with confirmation for delayed results.</td><td>Dependent on the customer returning to the site.</td><td>Payments not reflected in the store.</td></tr>
+  <tr><td>COD Collection (P8)</td><td>Orders marked as paid one by one.</td><td>Remittance recorded for all delivered orders at once.</td><td>No cash collection function.</td><td>Delayed recording of collections.</td></tr>
+  <tr><td>Reconciliation (P9)</td><td>Payouts matched manually in a spreadsheet.</td><td>Payouts matched automatically with an exception list.</td><td>No payout matching function.</td><td>Additional processing time and errors.</td></tr>
+  <tr><td>Refunds (P12)</td><td>Refunds processed outside the system.</td><td>Refunds recorded against the order.</td><td>No refund record in the order.</td><td>Records do not match the accounting book.</td></tr>
+</table>
+
+<h3>Order Fulfillment and Shipping</h3>
+<table>
+  <tr><th class="g1">Process Area</th><th class="g2">Current State (As-Is)</th><th class="g3">Desired State (To-Be)</th><th class="g4">GAP Identified</th><th class="g5">Risk / Impact</th></tr>
+  <tr><td>Fulfillment Status (P10)</td><td>Order jumps from Processing to Shipped.</td><td>Additional statuses for picked and packed.</td><td>No status for warehouse activities.</td><td>No visibility of order progress.</td></tr>
+  <tr><td>Picking and Packing</td><td>Printed picking sheet and whiteboard.</td><td>Picking list generated and confirmed in the system.</td><td>No warehouse workflow.</td><td>Wrong items picked and delayed orders.</td></tr>
+  <tr><td>Courier Setup (P11)</td><td>Registered couriers are not the ones used.</td><td>Actual couriers registered with working tracking links.</td><td>Courier list not configured.</td><td>Tracking links do not work.</td></tr>
+  <tr><td>Delivery Confirmation</td><td>Delivery status checked and marked manually.</td><td>Delivery status received from the courier.</td><td>No courier status integration.</td><td>Delayed order completion.</td></tr>
+</table>
+
+<h3>Returns and Refunds</h3>
+<table>
+  <tr><th class="g1">Process Area</th><th class="g2">Current State (As-Is)</th><th class="g3">Desired State (To-Be)</th><th class="g4">GAP Identified</th><th class="g5">Risk / Impact</th></tr>
+  <tr><td>Return Request (P12)</td><td>Requests received through chat or email.</td><td>Return requested from the customer account.</td><td>No returns module.</td><td>Requests are lost or inconsistent.</td></tr>
+  <tr><td>Return Receiving</td><td>Inspection result written in a spreadsheet.</td><td>Return receipt and condition recorded in the system.</td><td>No receiving record.</td><td>Returned items unaccounted for.</td></tr>
+  <tr><td>Stock Restoration</td><td>Stock quantity edited manually.</td><td>Approved returns restore stock automatically.</td><td>Restocking applies to cancellation only.</td><td>Inaccurate inventory records.</td></tr>
+  <tr><td>Refund Record</td><td>Refund recorded outside the system.</td><td>Refund attached to the order record.</td><td>No refund history in the order.</td><td>Double refunds and disputes.</td></tr>
+</table>
+
+<h3>Customer Notification and Support</h3>
+<table>
+  <tr><th class="g1">Process Area</th><th class="g2">Current State (As-Is)</th><th class="g3">Desired State (To-Be)</th><th class="g4">GAP Identified</th><th class="g5">Risk / Impact</th></tr>
+  <tr><td>Order Notifications (P13)</td><td>Only order confirmation is sent.</td><td>Notifications sent upon dispatch and delivery.</td><td>No shipment notifications configured.</td><td>High volume of status inquiries.</td></tr>
+  <tr><td>Notification Channel (P13)</td><td>Email notification only.</td><td>SMS notification for delivery updates.</td><td>Only one notification channel.</td><td>Notifications are not read.</td></tr>
+  <tr><td>Order Visibility (P10)</td><td>Order shows Processing for several days.</td><td>Order shows actual fulfillment progress.</td><td>No detailed order status.</td><td>Repeated customer follow-ups.</td></tr>
+  <tr><td>Support Information</td><td>Agents check three different systems.</td><td>One order view with complete status.</td><td>Information is spread across systems.</td><td>Slow and inconsistent responses.</td></tr>
+</table>
+
+<h3>Reporting and Finance Integration</h3>
+<table>
+  <tr><th class="g1">Process Area</th><th class="g2">Current State (As-Is)</th><th class="g3">Desired State (To-Be)</th><th class="g4">GAP Identified</th><th class="g5">Risk / Impact</th></tr>
+  <tr><td>Sales Reporting (P14)</td><td>Dashboard covers the webstore only.</td><td>One report covering all sales channels.</td><td>No consolidated reporting.</td><td>Decisions based on incomplete data.</td></tr>
+  <tr><td>Accounting Records (P14)</td><td>Figures rebuilt in spreadsheets.</td><td>Sales and tax data exported to accounting.</td><td>No accounting integration.</td><td>Time-consuming closing and errors.</td></tr>
+  <tr><td>Tax and VAT</td><td>Tax recomputed for filing.</td><td>Tax figures taken from the order records.</td><td>No tax report for filing.</td><td>Filing errors and penalties.</td></tr>
+  <tr><td>Data Reliability</td><td>All figures verified before release.</td><td>System accepted as the single source of data.</td><td>Several sources of the same figures.</td><td>Conflicting reports to management.</td></tr>
+</table>

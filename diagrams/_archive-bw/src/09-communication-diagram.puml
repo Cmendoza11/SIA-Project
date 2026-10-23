@@ -1,0 +1,28 @@
+@startuml 09-communication-diagram
+!include _style.iuml
+hide circle
+hide empty members
+title Vertex Commerce Inc. - Communication Diagram (Customer Places an Order)
+
+object ":Customer" as cust
+object ":Storefront" as sf
+object ":CheckoutAPI" as chk
+object ":Cart" as cart
+object ":Order" as ord
+object ":EventBus" as bus
+object ":PostingService" as post
+object ":SettingsService" as set
+object ":JournalService" as jrn
+object ":Ledger\n(PostgreSQL)" as db
+
+cust -right- sf : 1: place order >
+sf -right- chk : 2: POST /api/orders {cart_id} >
+chk -down- cart : 3: validate items, totals >
+chk -down- ord : 4: create order >
+ord -right- bus : 5: emit order_placed >
+bus -down- post : 6: postOrderSale(orderId) >
+post -left- set : 7: getAccountingSettings()\n8: resolveRoleAccounts() >
+post -down- jrn : 9: insertJournalEntry(Sale) >
+jrn -left- db : 10: INSERT entry, lines >
+chk -up- sf : 11: return order number >
+@enduml

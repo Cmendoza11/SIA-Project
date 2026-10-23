@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="1440" viewBox="0 0 950 1440" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<defs>
+  <marker id="m-arrow" viewBox="0 0 11 11" refX="0" refY="5.5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.8 L11,5.5 L0,10.2 Z" fill="#334155"/></marker>
+  <marker id="m-open" viewBox="0 0 12 12" refX="11.4" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0.8,0.8 L11.4,6 L0.8,11.2" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter"/></marker>
+  <marker id="m-tri" viewBox="0 0 14 16" refX="0" refY="8" markerWidth="14" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0.7,0.8 L13.4,8 L0.7,15.2 Z" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/></marker>
+  <marker id="m-triF" viewBox="0 0 14 16" refX="0" refY="8" markerWidth="14" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0.7,0.8 L13.4,8 L0.7,15.2 Z" fill="#334155" stroke="#334155" stroke-width="1.2"/></marker>
+  <marker id="m-diamond" viewBox="0 0 18 12" refX="0" refY="6" markerWidth="18" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0.6,6 L9,0.8 L17.4,6 L9,11.2 Z" fill="#334155" stroke="#334155" stroke-width="1.2"/></marker>
+  <marker id="m-diamondO" viewBox="0 0 18 12" refX="0" refY="6" markerWidth="18" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0.6,6 L9,0.8 L17.4,6 L9,11.2 Z" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<rect x="12" y="88" width="930" height="1252" fill="none" stroke="#475569" stroke-width="1.4"/>
+<path d="M12,88 H275.5649999999998 V102 L266.5649999999998,112 H12 Z" fill="#E8EEF5" stroke="#475569" stroke-width="1.4"/>
+<text x="20" y="105.0" font-size="12.5" fill="#1E293B" text-anchor="start" font-weight="bold">object  Ledger snapshot — Order #10001</text>
+<text x="36" y="1370.0" font-size="11.5" fill="#5B6B7F" text-anchor="start" font-weight="bold">Legend</text>
+<rect x="90.3604" y="1358" width="22" height="14" rx="3" fill="#FFF3E2" stroke="#C26A00" stroke-width="1.3"/>
+<text x="120.3604" y="1369.5" font-size="11.5" fill="#1E293B" text-anchor="start">Accounting object</text>
+<rect x="229.28040000000001" y="1358" width="22" height="14" rx="3" fill="#EAF2FB" stroke="#2F5C8F" stroke-width="1.3"/>
+<text x="259.2804" y="1369.5" font-size="11.5" fill="#1E293B" text-anchor="start">EverShop object</text>
+<rect x="360.1504" y="1358" width="22" height="14" rx="3" fill="#FFF9DD" stroke="#9A7400" stroke-width="1.3"/>
+<text x="390.1504" y="1369.5" font-size="11.5" fill="#1E293B" text-anchor="start">Account</text>
+<path d="M448.0104,1365 H482.0104" stroke="#334155" stroke-width="1.5" marker-end="url(#m-open)"/>
+<text x="492.0104" y="1369.5" font-size="11.5" fill="#1E293B" text-anchor="start">Link</text>
+<path d="M548.5504,1365 H564.5504" stroke="#334155" stroke-width="1.5" marker-start="url(#m-diamond)"/>
+<text x="574.5504" y="1369.5" font-size="11.5" fill="#1E293B" text-anchor="start">Composition</text>
+<path d="M96,1389 H130" stroke="#334155" stroke-width="1.5" stroke-dasharray="7 5" marker-end="url(#m-open)"/>
+<text x="140" y="1393.5" font-size="11.5" fill="#1E293B" text-anchor="start">Setting maps to account</text>
+<text x="32" y="42.0" font-size="23" fill="#0F2E4C" text-anchor="start" font-weight="bold">Object Diagram — Snapshot after COD Order #10001 was Paid</text>
+<text x="32" y="64.0" font-size="13" fill="#5B6B7F" text-anchor="start">Vertex Commerce Inc.  ·  Accounting-Centered ERP built on EverShop 2.1.3</text>
+<line x1="32" y1="78" x2="918" y2="78" stroke="#CBD5E1" stroke-width="1.2"/>
+<line x1="32" y1="1406" x2="918" y2="1406" stroke="#E2E8F0" stroke-width="1"/>
+<text x="32" y="1425.0" font-size="11" fill="#5B6B7F" text-anchor="start">Basis: accounting/services/posting/postOrderEntries.ts (saleDrafts, ensureSale, payment lines), Version-1.0.0 seeded accounts, accountingSettings.ts.</text>
+<path d="M480.0,336.0 L480.0,296.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-open)"/>
+<path d="M480.0,490.0 L480.0,504.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-start="url(#m-diamond)"/>
+<path d="M168.0,504.0 L792.0,504.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt"/>
+<path d="M168.0,504.0 L168.0,530.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-open)"/>
+<path d="M480.0,504.0 L480.0,530.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-open)"/>
+<path d="M792.0,504.0 L792.0,530.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-open)"/>
+<path d="M480.0,966.0 L480.0,984.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-start="url(#m-diamond)"/>
+<path d="M168.0,984.0 L792.0,984.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt"/>
+<path d="M168.0,984.0 L168.0,1010.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-open)"/>
+<path d="M792.0,984.0 L792.0,1010.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-open)"/>
+<path d="M168.0,618.0 L168.0,672.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-open)"/>
+<path d="M480.0,618.0 L480.0,672.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-open)"/>
+<path d="M792.0,618.0 L792.0,672.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-open)"/>
+<path d="M168.0,1098.0 L168.0,1146.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-open)"/>
+<path d="M920.0,1040.0 L930.0,1040.0 L930.0,716.0 L920.0,716.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-open)"/>
+<path d="M352.0,860.0 L18.0,860.0 L18.0,200.0 L352.0,200.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-open)"/>
+<path d="M352.0,1190.0 L296.0,1190.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" stroke-dasharray="6 4" marker-end="url(#m-open)"/>
+<rect x="352" y="112" width="256" height="184" fill="#FFFFFF" stroke="#2F5C8F" stroke-width="1.5"/>
+<rect x="352" y="112" width="256" height="30" fill="#D3E4F6" stroke="#2F5C8F" stroke-width="1.5"/>
+<rect x="352" y="336" width="256" height="136" fill="#FFFFFF" stroke="#C26A00" stroke-width="1.5"/>
+<rect x="352" y="336" width="256" height="30" fill="#FFE0B5" stroke="#C26A00" stroke-width="1.5"/>
+<rect x="40" y="530" width="256" height="88" fill="#FFFFFF" stroke="#C26A00" stroke-width="1.5"/>
+<rect x="40" y="530" width="256" height="30" fill="#FFE0B5" stroke="#C26A00" stroke-width="1.5"/>
+<rect x="352" y="530" width="256" height="88" fill="#FFFFFF" stroke="#C26A00" stroke-width="1.5"/>
+<rect x="352" y="530" width="256" height="30" fill="#FFE0B5" stroke="#C26A00" stroke-width="1.5"/>
+<rect x="664" y="530" width="256" height="88" fill="#FFFFFF" stroke="#C26A00" stroke-width="1.5"/>
+<rect x="664" y="530" width="256" height="30" fill="#FFE0B5" stroke="#C26A00" stroke-width="1.5"/>
+<rect x="40" y="672" width="256" height="88" fill="#FFFFFF" stroke="#9A7400" stroke-width="1.5"/>
+<rect x="40" y="672" width="256" height="30" fill="#FBEAA6" stroke="#9A7400" stroke-width="1.5"/>
+<rect x="352" y="672" width="256" height="88" fill="#FFFFFF" stroke="#9A7400" stroke-width="1.5"/>
+<rect x="352" y="672" width="256" height="30" fill="#FBEAA6" stroke="#9A7400" stroke-width="1.5"/>
+<rect x="664" y="672" width="256" height="88" fill="#FFFFFF" stroke="#9A7400" stroke-width="1.5"/>
+<rect x="664" y="672" width="256" height="30" fill="#FBEAA6" stroke="#9A7400" stroke-width="1.5"/>
+<rect x="352" y="812" width="256" height="136" fill="#FFFFFF" stroke="#C26A00" stroke-width="1.5"/>
+<rect x="352" y="812" width="256" height="30" fill="#FFE0B5" stroke="#C26A00" stroke-width="1.5"/>
+<rect x="40" y="1010" width="256" height="88" fill="#FFFFFF" stroke="#C26A00" stroke-width="1.5"/>
+<rect x="40" y="1010" width="256" height="30" fill="#FFE0B5" stroke="#C26A00" stroke-width="1.5"/>
+<rect x="664" y="1010" width="256" height="88" fill="#FFFFFF" stroke="#C26A00" stroke-width="1.5"/>
+<rect x="664" y="1010" width="256" height="30" fill="#FFE0B5" stroke="#C26A00" stroke-width="1.5"/>
+<rect x="40" y="1146" width="256" height="88" fill="#FFFFFF" stroke="#9A7400" stroke-width="1.5"/>
+<rect x="40" y="1146" width="256" height="30" fill="#FBEAA6" stroke="#9A7400" stroke-width="1.5"/>
+<rect x="352" y="1130" width="256" height="152" fill="#FFFFFF" stroke="#C26A00" stroke-width="1.5"/>
+<rect x="352" y="1130" width="256" height="30" fill="#FFE0B5" stroke="#C26A00" stroke-width="1.5"/>
+<path d="M664,1146 H908 L920,1158 V1314 H664 Z" fill="#FFFBE8" stroke="#B08D00" stroke-width="1.3"/><path d="M908,1146 V1158 H920" fill="none" stroke="#B08D00" stroke-width="1.3"/>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiMyRjVDOEYiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItZmlsZS1pbnZvaWNlIgo+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTE0IDN2NGExIDEgMCAwIDAgMSAxaDQiIC8+CiAgPHBhdGggZD0iTTE3IDIxaC0xMGEyIDIgMCAwIDEgLTIgLTJ2LTE0YTIgMiAwIDAgMSAyIC0yaDdsNSA1djExYTIgMiAwIDAgMSAtMiAyeiIgLz4KICA8cGF0aCBkPSJNOSA3bDEgMCIgLz4KICA8cGF0aCBkPSJNOSAxM2w2IDAiIC8+CiAgPHBhdGggZD0iTTEzIDE3bDIgMCIgLz4KPC9zdmc+" x="360" y="117" width="20" height="20"/>
+<text x="488" y="133.0" font-size="13.5" fill="#15304D" text-anchor="middle" font-weight="bold" text-decoration="underline">order10001 : Order</text>
+<text x="361" y="159.0" font-size="11.5" fill="#1E293B" text-anchor="start">orderNumber = &quot;10001&quot;</text>
+<text x="361" y="175.0" font-size="11.5" fill="#1E293B" text-anchor="start">paymentMethod = &quot;cod&quot;</text>
+<text x="361" y="191.0" font-size="11.5" fill="#1E293B" text-anchor="start">paymentStatus = &quot;paid&quot;</text>
+<text x="361" y="207.0" font-size="11.5" fill="#1E293B" text-anchor="start">status = &quot;completed&quot;</text>
+<text x="361" y="223.0" font-size="11.5" fill="#1E293B" text-anchor="start">currency = &quot;PHP&quot;</text>
+<text x="361" y="239.0" font-size="11.5" fill="#1E293B" text-anchor="start">subTotal = 30.00</text>
+<text x="361" y="255.0" font-size="11.5" fill="#1E293B" text-anchor="start">shippingFeeExclTax = 100.00</text>
+<text x="361" y="271.0" font-size="11.5" fill="#1E293B" text-anchor="start">totalTaxAmount = 0.00</text>
+<text x="361" y="287.0" font-size="11.5" fill="#1E293B" text-anchor="start">grandTotal = 130.00</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiNDMjZBMDAiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItbm90ZWJvb2siCj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNNiA0aDExYTIgMiAwIDAgMSAyIDJ2MTJhMiAyIDAgMCAxIC0yIDJoLTExYTEgMSAwIDAgMSAtMSAtMXYtMTRhMSAxIDAgMCAxIDEgLTFtMyAwdjE4IiAvPgogIDxwYXRoIGQ9Ik0xMyA4bDIgMCIgLz4KICA8cGF0aCBkPSJNMTMgMTJsMiAwIiAvPgo8L3N2Zz4=" x="360" y="341" width="20" height="20"/>
+<text x="488" y="357.0" font-size="13.5" fill="#4F2C00" text-anchor="middle" font-weight="bold" text-decoration="underline">je1 : JournalEntry</text>
+<text x="361" y="383.0" font-size="11.5" fill="#1E293B" text-anchor="start">entryNumber = &quot;JE-000001&quot;</text>
+<text x="361" y="399.0" font-size="11.5" fill="#1E293B" text-anchor="start">description = &quot;Sale - Order #10001&quot;</text>
+<text x="361" y="415.0" font-size="11.5" fill="#1E293B" text-anchor="start">reference = &quot;#10001&quot;</text>
+<text x="361" y="431.0" font-size="11.5" fill="#1E293B" text-anchor="start">sourceType = &quot;order&quot;</text>
+<text x="361" y="447.0" font-size="11.5" fill="#1E293B" text-anchor="start">sourceId = order10001.uuid</text>
+<text x="361" y="463.0" font-size="11.5" fill="#1E293B" text-anchor="start">sourceEvent = sale</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiNDMjZBMDAiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItbGlzdC1kZXRhaWxzIgo+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTEzIDVoOCIgLz4KICA8cGF0aCBkPSJNMTMgOWg1IiAvPgogIDxwYXRoIGQ9Ik0xMyAxNWg4IiAvPgogIDxwYXRoIGQ9Ik0xMyAxOWg1IiAvPgogIDxwYXRoIGQ9Ik0zIDRtMCAxYTEgMSAwIDAgMSAxIC0xaDRhMSAxIDAgMCAxIDEgMXY0YTEgMSAwIDAgMSAtMSAxaC00YTEgMSAwIDAgMSAtMSAtMXoiIC8+CiAgPHBhdGggZD0iTTMgMTRtMCAxYTEgMSAwIDAgMSAxIC0xaDRhMSAxIDAgMCAxIDEgMXY0YTEgMSAwIDAgMSAtMSAxaC00YTEgMSAwIDAgMSAtMSAtMXoiIC8+Cjwvc3ZnPg==" x="48" y="535" width="20" height="20"/>
+<text x="176" y="551.0" font-size="13.5" fill="#4F2C00" text-anchor="middle" font-weight="bold" text-decoration="underline">l2 : JournalLine</text>
+<text x="49" y="577.0" font-size="11.5" fill="#1E293B" text-anchor="start">description = &quot;Merchandise sales&quot;</text>
+<text x="49" y="593.0" font-size="11.5" fill="#1E293B" text-anchor="start">debit = 0.00</text>
+<text x="49" y="609.0" font-size="11.5" fill="#1E293B" text-anchor="start">credit = 30.00</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiNDMjZBMDAiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItbGlzdC1kZXRhaWxzIgo+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTEzIDVoOCIgLz4KICA8cGF0aCBkPSJNMTMgOWg1IiAvPgogIDxwYXRoIGQ9Ik0xMyAxNWg4IiAvPgogIDxwYXRoIGQ9Ik0xMyAxOWg1IiAvPgogIDxwYXRoIGQ9Ik0zIDRtMCAxYTEgMSAwIDAgMSAxIC0xaDRhMSAxIDAgMCAxIDEgMXY0YTEgMSAwIDAgMSAtMSAxaC00YTEgMSAwIDAgMSAtMSAtMXoiIC8+CiAgPHBhdGggZD0iTTMgMTRtMCAxYTEgMSAwIDAgMSAxIC0xaDRhMSAxIDAgMCAxIDEgMXY0YTEgMSAwIDAgMSAtMSAxaC00YTEgMSAwIDAgMSAtMSAtMXoiIC8+Cjwvc3ZnPg==" x="360" y="535" width="20" height="20"/>
+<text x="488" y="551.0" font-size="13.5" fill="#4F2C00" text-anchor="middle" font-weight="bold" text-decoration="underline">l3 : JournalLine</text>
+<text x="361" y="577.0" font-size="11.5" fill="#1E293B" text-anchor="start">description = &quot;Shipping fee&quot;</text>
+<text x="361" y="593.0" font-size="11.5" fill="#1E293B" text-anchor="start">debit = 0.00</text>
+<text x="361" y="609.0" font-size="11.5" fill="#1E293B" text-anchor="start">credit = 100.00</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiNDMjZBMDAiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItbGlzdC1kZXRhaWxzIgo+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTEzIDVoOCIgLz4KICA8cGF0aCBkPSJNMTMgOWg1IiAvPgogIDxwYXRoIGQ9Ik0xMyAxNWg4IiAvPgogIDxwYXRoIGQ9Ik0xMyAxOWg1IiAvPgogIDxwYXRoIGQ9Ik0zIDRtMCAxYTEgMSAwIDAgMSAxIC0xaDRhMSAxIDAgMCAxIDEgMXY0YTEgMSAwIDAgMSAtMSAxaC00YTEgMSAwIDAgMSAtMSAtMXoiIC8+CiAgPHBhdGggZD0iTTMgMTRtMCAxYTEgMSAwIDAgMSAxIC0xaDRhMSAxIDAgMCAxIDEgMXY0YTEgMSAwIDAgMSAtMSAxaC00YTEgMSAwIDAgMSAtMSAtMXoiIC8+Cjwvc3ZnPg==" x="672" y="535" width="20" height="20"/>
+<text x="800" y="551.0" font-size="13.5" fill="#4F2C00" text-anchor="middle" font-weight="bold" text-decoration="underline">l1 : JournalLine</text>
+<text x="673" y="577.0" font-size="11.5" fill="#1E293B" text-anchor="start">description = &quot;Order #10001&quot;</text>
+<text x="673" y="593.0" font-size="11.5" fill="#1E293B" text-anchor="start">debit = 130.00</text>
+<text x="673" y="609.0" font-size="11.5" fill="#1E293B" text-anchor="start">credit = 0.00</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiM5QTc0MDAiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItYm9vayIKPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0zIDE5YTkgOSAwIDAgMSA5IDBhOSA5IDAgMCAxIDkgMCIgLz4KICA8cGF0aCBkPSJNMyA2YTkgOSAwIDAgMSA5IDBhOSA5IDAgMCAxIDkgMCIgLz4KICA8cGF0aCBkPSJNMyA2bDAgMTMiIC8+CiAgPHBhdGggZD0iTTEyIDZsMCAxMyIgLz4KICA8cGF0aCBkPSJNMjEgNmwwIDEzIiAvPgo8L3N2Zz4=" x="48" y="677" width="20" height="20"/>
+<text x="176" y="693.0" font-size="13.5" fill="#433200" text-anchor="middle" font-weight="bold" text-decoration="underline">sales : AccountingAccount</text>
+<text x="49" y="719.0" font-size="11.5" fill="#1E293B" text-anchor="start">code = &quot;4000&quot;</text>
+<text x="49" y="735.0" font-size="11.5" fill="#1E293B" text-anchor="start">name = &quot;Sales Revenue&quot;</text>
+<text x="49" y="751.0" font-size="11.5" fill="#1E293B" text-anchor="start">type = revenue</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiM5QTc0MDAiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItYm9vayIKPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0zIDE5YTkgOSAwIDAgMSA5IDBhOSA5IDAgMCAxIDkgMCIgLz4KICA8cGF0aCBkPSJNMyA2YTkgOSAwIDAgMSA5IDBhOSA5IDAgMCAxIDkgMCIgLz4KICA8cGF0aCBkPSJNMyA2bDAgMTMiIC8+CiAgPHBhdGggZD0iTTEyIDZsMCAxMyIgLz4KICA8cGF0aCBkPSJNMjEgNmwwIDEzIiAvPgo8L3N2Zz4=" x="360" y="677" width="20" height="20"/>
+<text x="488" y="693.0" font-size="13.5" fill="#433200" text-anchor="middle" font-weight="bold" text-decoration="underline">ship : AccountingAccount</text>
+<text x="361" y="719.0" font-size="11.5" fill="#1E293B" text-anchor="start">code = &quot;4300&quot;</text>
+<text x="361" y="735.0" font-size="11.5" fill="#1E293B" text-anchor="start">name = &quot;Shipping Income&quot;</text>
+<text x="361" y="751.0" font-size="11.5" fill="#1E293B" text-anchor="start">type = revenue</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiM5QTc0MDAiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItYm9vayIKPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0zIDE5YTkgOSAwIDAgMSA5IDBhOSA5IDAgMCAxIDkgMCIgLz4KICA8cGF0aCBkPSJNMyA2YTkgOSAwIDAgMSA5IDBhOSA5IDAgMCAxIDkgMCIgLz4KICA8cGF0aCBkPSJNMyA2bDAgMTMiIC8+CiAgPHBhdGggZD0iTTEyIDZsMCAxMyIgLz4KICA8cGF0aCBkPSJNMjEgNmwwIDEzIiAvPgo8L3N2Zz4=" x="672" y="677" width="20" height="20"/>
+<text x="800" y="693.0" font-size="13.5" fill="#433200" text-anchor="middle" font-weight="bold" text-decoration="underline">ar : AccountingAccount</text>
+<text x="673" y="719.0" font-size="11.5" fill="#1E293B" text-anchor="start">code = &quot;1100&quot;</text>
+<text x="673" y="735.0" font-size="11.5" fill="#1E293B" text-anchor="start">name = &quot;Accounts Receivable&quot;</text>
+<text x="673" y="751.0" font-size="11.5" fill="#1E293B" text-anchor="start">type = asset · balance = 0.00</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiNDMjZBMDAiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItbm90ZWJvb2siCj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNNiA0aDExYTIgMiAwIDAgMSAyIDJ2MTJhMiAyIDAgMCAxIC0yIDJoLTExYTEgMSAwIDAgMSAtMSAtMXYtMTRhMSAxIDAgMCAxIDEgLTFtMyAwdjE4IiAvPgogIDxwYXRoIGQ9Ik0xMyA4bDIgMCIgLz4KICA8cGF0aCBkPSJNMTMgMTJsMiAwIiAvPgo8L3N2Zz4=" x="360" y="817" width="20" height="20"/>
+<text x="488" y="833.0" font-size="13.5" fill="#4F2C00" text-anchor="middle" font-weight="bold" text-decoration="underline">je2 : JournalEntry</text>
+<text x="361" y="859.0" font-size="11.5" fill="#1E293B" text-anchor="start">entryNumber = &quot;JE-000002&quot;</text>
+<text x="361" y="875.0" font-size="11.5" fill="#1E293B" text-anchor="start">description = &quot;Payment received -</text>
+<text x="361" y="891.0" font-size="11.5" fill="#1E293B" text-anchor="start">   Order #10001 (Cash on Delivery)&quot;</text>
+<text x="361" y="907.0" font-size="11.5" fill="#1E293B" text-anchor="start">reference = &quot;#10001&quot;</text>
+<text x="361" y="923.0" font-size="11.5" fill="#1E293B" text-anchor="start">sourceType = &quot;order&quot;</text>
+<text x="361" y="939.0" font-size="11.5" fill="#1E293B" text-anchor="start">sourceEvent = payment</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiNDMjZBMDAiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItbGlzdC1kZXRhaWxzIgo+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTEzIDVoOCIgLz4KICA8cGF0aCBkPSJNMTMgOWg1IiAvPgogIDxwYXRoIGQ9Ik0xMyAxNWg4IiAvPgogIDxwYXRoIGQ9Ik0xMyAxOWg1IiAvPgogIDxwYXRoIGQ9Ik0zIDRtMCAxYTEgMSAwIDAgMSAxIC0xaDRhMSAxIDAgMCAxIDEgMXY0YTEgMSAwIDAgMSAtMSAxaC00YTEgMSAwIDAgMSAtMSAtMXoiIC8+CiAgPHBhdGggZD0iTTMgMTRtMCAxYTEgMSAwIDAgMSAxIC0xaDRhMSAxIDAgMCAxIDEgMXY0YTEgMSAwIDAgMSAtMSAxaC00YTEgMSAwIDAgMSAtMSAtMXoiIC8+Cjwvc3ZnPg==" x="48" y="1015" width="20" height="20"/>
+<text x="176" y="1031.0" font-size="13.5" fill="#4F2C00" text-anchor="middle" font-weight="bold" text-decoration="underline">l4 : JournalLine</text>
+<text x="49" y="1057.0" font-size="11.5" fill="#1E293B" text-anchor="start">description = &quot;Cash received&quot;</text>
+<text x="49" y="1073.0" font-size="11.5" fill="#1E293B" text-anchor="start">debit = 130.00</text>
+<text x="49" y="1089.0" font-size="11.5" fill="#1E293B" text-anchor="start">credit = 0.00</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiNDMjZBMDAiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItbGlzdC1kZXRhaWxzIgo+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTEzIDVoOCIgLz4KICA8cGF0aCBkPSJNMTMgOWg1IiAvPgogIDxwYXRoIGQ9Ik0xMyAxNWg4IiAvPgogIDxwYXRoIGQ9Ik0xMyAxOWg1IiAvPgogIDxwYXRoIGQ9Ik0zIDRtMCAxYTEgMSAwIDAgMSAxIC0xaDRhMSAxIDAgMCAxIDEgMXY0YTEgMSAwIDAgMSAtMSAxaC00YTEgMSAwIDAgMSAtMSAtMXoiIC8+CiAgPHBhdGggZD0iTTMgMTRtMCAxYTEgMSAwIDAgMSAxIC0xaDRhMSAxIDAgMCAxIDEgMXY0YTEgMSAwIDAgMSAtMSAxaC00YTEgMSAwIDAgMSAtMSAtMXoiIC8+Cjwvc3ZnPg==" x="672" y="1015" width="20" height="20"/>
+<text x="800" y="1031.0" font-size="13.5" fill="#4F2C00" text-anchor="middle" font-weight="bold" text-decoration="underline">l5 : JournalLine</text>
+<text x="673" y="1057.0" font-size="11.5" fill="#1E293B" text-anchor="start">description = &quot;Order #10001&quot;</text>
+<text x="673" y="1073.0" font-size="11.5" fill="#1E293B" text-anchor="start">debit = 0.00</text>
+<text x="673" y="1089.0" font-size="11.5" fill="#1E293B" text-anchor="start">credit = 130.00</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiM5QTc0MDAiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItYm9vayIKPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0zIDE5YTkgOSAwIDAgMSA5IDBhOSA5IDAgMCAxIDkgMCIgLz4KICA8cGF0aCBkPSJNMyA2YTkgOSAwIDAgMSA5IDBhOSA5IDAgMCAxIDkgMCIgLz4KICA8cGF0aCBkPSJNMyA2bDAgMTMiIC8+CiAgPHBhdGggZD0iTTEyIDZsMCAxMyIgLz4KICA8cGF0aCBkPSJNMjEgNmwwIDEzIiAvPgo8L3N2Zz4=" x="48" y="1151" width="20" height="20"/>
+<text x="176" y="1167.0" font-size="13.5" fill="#433200" text-anchor="middle" font-weight="bold" text-decoration="underline">cash : AccountingAccount</text>
+<text x="49" y="1193.0" font-size="11.5" fill="#1E293B" text-anchor="start">code = &quot;1000&quot;</text>
+<text x="49" y="1209.0" font-size="11.5" fill="#1E293B" text-anchor="start">name = &quot;Cash on Hand&quot;</text>
+<text x="49" y="1225.0" font-size="11.5" fill="#1E293B" text-anchor="start">type = asset · balance = 130.00</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiNDMjZBMDAiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItYWRqdXN0bWVudHMiCj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNNCAxMGEyIDIgMCAxIDAgNCAwYTIgMiAwIDAgMCAtNCAwIiAvPgogIDxwYXRoIGQ9Ik02IDR2NCIgLz4KICA8cGF0aCBkPSJNNiAxMnY4IiAvPgogIDxwYXRoIGQ9Ik0xMCAxNmEyIDIgMCAxIDAgNCAwYTIgMiAwIDAgMCAtNCAwIiAvPgogIDxwYXRoIGQ9Ik0xMiA0djEwIiAvPgogIDxwYXRoIGQ9Ik0xMiAxOHYyIiAvPgogIDxwYXRoIGQ9Ik0xNiA3YTIgMiAwIDEgMCA0IDBhMiAyIDAgMCAwIC00IDAiIC8+CiAgPHBhdGggZD0iTTE4IDR2MSIgLz4KICA8cGF0aCBkPSJNMTggOXYxMSIgLz4KPC9zdmc+" x="360" y="1135" width="20" height="20"/>
+<text x="488" y="1151.0" font-size="13.5" fill="#4F2C00" text-anchor="middle" font-weight="bold" text-decoration="underline">settings : AccountingSettings</text>
+<text x="361" y="1177.0" font-size="11.5" fill="#1E293B" text-anchor="start">companyName = &quot;Vertex Commerce Inc.&quot;</text>
+<text x="361" y="1193.0" font-size="11.5" fill="#1E293B" text-anchor="start">currency = &quot;PHP&quot;</text>
+<text x="361" y="1209.0" font-size="11.5" fill="#1E293B" text-anchor="start">entryPrefix = &quot;JE-&quot;</text>
+<text x="361" y="1225.0" font-size="11.5" fill="#1E293B" text-anchor="start">autoPost = true</text>
+<text x="361" y="1241.0" font-size="11.5" fill="#1E293B" text-anchor="start">receivable = &quot;1100&quot;</text>
+<text x="361" y="1257.0" font-size="11.5" fill="#1E293B" text-anchor="start">sales = &quot;4000&quot; · shipping = &quot;4300&quot;</text>
+<text x="361" y="1273.0" font-size="11.5" fill="#1E293B" text-anchor="start">cashCod = &quot;1000&quot;</text>
+<rect x="488.0" y="305.0" width="41.1" height="17.3" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="492" y="318.0" font-size="11" fill="#1E293B" text-anchor="start" font-style="italic">source</text>
+<rect x="488.0" y="483.0" width="31.4" height="17.3" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="492" y="496.0" font-size="11" fill="#1E293B" text-anchor="start" font-style="italic">lines</text>
+<rect x="488.0" y="963.0" width="31.4" height="17.3" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="492" y="976.0" font-size="11" fill="#1E293B" text-anchor="start" font-style="italic">lines</text>
+<rect x="176.0" y="635.0" width="46.9" height="17.3" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="180" y="648.0" font-size="11" fill="#1E293B" text-anchor="start" font-style="italic">account</text>
+<rect x="488.0" y="635.0" width="46.9" height="17.3" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="492" y="648.0" font-size="11" fill="#1E293B" text-anchor="start" font-style="italic">account</text>
+<rect x="800.0" y="635.0" width="46.9" height="17.3" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="804" y="648.0" font-size="11" fill="#1E293B" text-anchor="start" font-style="italic">account</text>
+<rect x="176.0" y="1111.0" width="46.9" height="17.3" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="180" y="1124.0" font-size="11" fill="#1E293B" text-anchor="start" font-style="italic">account</text>
+<rect x="875.1" y="887.0" width="46.9" height="17.3" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="918" y="900.0" font-size="11" fill="#1E293B" text-anchor="end" font-style="italic">account</text>
+<rect x="165.4" y="181.0" width="41.1" height="17.3" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="186" y="194.0" font-size="11" fill="#1E293B" text-anchor="middle" font-style="italic">source</text>
+<rect x="299.0" y="1170.0" width="49.9" height="17.3" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="324" y="1183.0" font-size="11" fill="#1E293B" text-anchor="middle" font-style="italic">cashCod</text>
+<text x="674" y="1164.0" font-size="11" fill="#3D3200" text-anchor="start" font-weight="bold">Both entries balance</text>
+<text x="674" y="1179.0" font-size="11" fill="#3D3200" text-anchor="start">JE-000001</text>
+<text x="674" y="1194.0" font-size="11" fill="#3D3200" text-anchor="start">  Dr 1100 A/R          130.00</text>
+<text x="674" y="1209.0" font-size="11" fill="#3D3200" text-anchor="start">  Cr 4000 Sales           30.00</text>
+<text x="674" y="1224.0" font-size="11" fill="#3D3200" text-anchor="start">  Cr 4300 Shipping     100.00</text>
+<text x="674" y="1239.0" font-size="11" fill="#3D3200" text-anchor="start">JE-000002</text>
+<text x="674" y="1254.0" font-size="11" fill="#3D3200" text-anchor="start">  Dr 1000 Cash         130.00</text>
+<text x="674" y="1269.0" font-size="11" fill="#3D3200" text-anchor="start">  Cr 1100 A/R          130.00</text>
+<text x="674" y="1284.0" font-size="11" fill="#3D3200" text-anchor="start">Zero VAT line is dropped.</text>
+</svg>

@@ -1,0 +1,32 @@
+@startuml 08-state-machine-diagram
+!include _style.iuml
+hide empty description
+title Vertex Commerce Inc. - State Machine Diagram (Order and its Ledger Postings)
+
+[*] --> New : order placed /\npost Sale entry
+
+state New : payment_status = pending
+state New : Dr Accounts Receivable, Cr Sales
+
+state Processing : payment_status = paid / captured
+state Processing : entry / post Payment entry
+
+state Completed : shipment delivered
+
+state Closed : refunded or archived
+
+state Canceled : payment_status = canceled
+state Canceled : entry / post Cancellation (reverse Sale)
+
+New --> Processing : COD marked paid\nor gateway captured
+New --> Canceled : cancel order\n[not yet paid]
+New --> New : payment failed /\nno posting
+Processing --> Completed : shipment delivered
+Processing --> Closed : full refund /\npost Refund entry
+Completed --> Closed : full refund /\npost Refund entry
+Completed --> Closed : close order
+Processing --> Processing : partial refund /\nmanual journal entry
+
+Canceled --> [*]
+Closed --> [*]
+@enduml

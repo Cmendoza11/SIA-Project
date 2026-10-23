@@ -1,0 +1,54 @@
+@startuml 06-sequence-diagram
+!include _style.iuml
+skinparam sequenceMessageAlign center
+skinparam responseMessageBelowArrow true
+autonumber
+title Vertex Commerce Inc. - Sequence Diagram (Mark COD Order as Paid and Post to Ledger)
+
+actor "Operations Staff" as staff
+participant "Admin Panel\n(Order page)" as ui
+participant "POST /api/cod/captures" as api
+participant "OMS\nupdatePaymentStatus()" as oms
+participant "Accounting\nbootstrap hook" as hook
+database "PostgreSQL" as db
+participant "Event Manager" as em
+participant "postPaymentEntry\nsubscriber" as sub
+participant "PostingService" as post
+participant "SettingsService" as set
+participant "JournalService" as jrn
+
+staff -> ui : click "Capture payment"
+ui -> api : { order_id }
+api -> db : SELECT order by uuid
+db --> api : order (payment_status = pending)
+api -> oms : updatePaymentStatus(orderId, "paid")
+oms -> db : UPDATE order SET payment_status = 'paid'
+oms -> hook : hookAfter changePaymentStatus
+hook -> db : INSERT event\naccounting_payment_status_changed
+oms --> api : done
+api --> ui : 200 OK
+ui --> staff : "Payment captured"
+
+== Asynchronous (event processing) ==
+
+db -> em : NOTIFY new event
+em -> sub : postPaymentEntry({ orderId, status })
+sub -> post : postOrderPaymentStatus(orderId, "paid")
+post -> set : getAccountingSettings()
+set --> post : autoPost, currency, mapping
+post -> db : SELECT order
+alt auto-post disabled or currency differs
+  post --> sub : skip (warning logged)
+else posting allowed
+  post -> set : resolveRoleAccounts(settings)
+  set --> post : Cash on Hand, Accounts Receivable
+  post -> db : sale entry exists?
+  opt no sale entry yet
+    post -> jrn : insertJournalEntry(Sale)
+  end
+  post -> jrn : insertJournalEntry(Payment)
+  jrn -> db : BEGIN; INSERT entry + 2 lines; COMMIT
+  jrn --> post : JE-000002
+  post --> sub : posted
+end
+@enduml

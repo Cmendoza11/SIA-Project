@@ -1,0 +1,62 @@
+@startuml 05-activity-diagram
+!include _style.iuml
+skinparam ActivityBackgroundColor white
+skinparam ActivityBorderColor black
+skinparam swimlaneWidth same
+title Vertex Commerce Inc. - Activity Diagram (Order-to-Ledger Process)
+
+|Customer|
+start
+:Add products to cart;
+:Enter address and choose
+shipping method;
+:Choose payment method;
+:Place order;
+
+|EverShop Store|
+:Create order
+(payment_status = pending);
+:Emit **order_placed** event;
+
+|Accounting Module|
+if (Auto-posting enabled\nand currency = PHP?) then (yes)
+  :Post **Sale** entry
+  Dr Accounts Receivable
+  Cr Sales, Shipping Income, Output VAT;
+else (no)
+  :Skip; accountant records
+  a manual entry;
+endif
+
+|EverShop Store|
+if (Payment method?) then (Stripe / PayPal)
+  :Capture payment
+  through gateway;
+else (Cash on Delivery)
+  |Operations Staff|
+  :Deliver parcel and
+  collect cash;
+  if (Customer paid?) then (yes)
+    :Mark order as paid;
+  else (no)
+    :Cancel order;
+    |Accounting Module|
+    :Post **Cancellation**
+    (reverse the sale entry);
+    stop
+  endif
+endif
+
+|EverShop Store|
+:Update payment_status = paid;
+:Emit **accounting_payment_status_changed**
+(same transaction);
+
+|Accounting Module|
+:Post **Payment** entry
+Dr Cash on Hand / Cash in Bank
+Cr Accounts Receivable;
+:Entry appears in Journal Entries
+with link to the order;
+stop
+@enduml

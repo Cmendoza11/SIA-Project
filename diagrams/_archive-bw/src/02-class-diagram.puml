@@ -1,0 +1,167 @@
+@startuml 02-class-diagram
+!include _style.iuml
+hide circle
+skinparam classAttributeIconSize 0
+title Vertex Commerce Inc. - Class Diagram (Accounting Domain)
+
+enum AccountType {
+  asset
+  liability
+  equity
+  revenue
+  expense
+}
+
+enum NormalBalance {
+  debit
+  credit
+}
+
+enum SourceEvent {
+  sale
+  payment
+  refund
+  cancel
+}
+
+class AccountingAccount {
+  - accountingAccountId : int
+  - uuid : UUID
+  - code : string
+  - name : string
+  - type : AccountType
+  - normalBalance : NormalBalance
+  - description : string
+  - status : int
+  - createdAt : datetime
+  - updatedAt : datetime
+  + getBalance() : decimal
+}
+
+class JournalEntry {
+  - accountingJournalEntryId : int
+  - uuid : UUID
+  - entryDate : date
+  - reference : string
+  - description : string
+  - createdBy : int
+  - sourceType : string
+  - sourceId : string
+  - sourceEvent : SourceEvent
+  - createdAt : datetime
+  + getEntryNumber() : string
+  + getTotalDebit() : decimal
+  + getTotalCredit() : decimal
+  + isAutoPosted() : boolean
+}
+
+class JournalLine {
+  - accountingJournalLineId : int
+  - description : string
+  - debit : decimal
+  - credit : decimal
+  - sortOrder : int
+}
+
+class AccountingSettings {
+  - companyName : string
+  - companyTin : string
+  - companyAddress : string
+  - currency : string
+  - fiscalYearStartMonth : int
+  - entryPrefix : string
+  - autoPost : boolean
+  - accounts : Map<AccountRole, UUID>
+}
+
+class AccountRole {
+  - role : string
+  - settingName : string
+  - defaultCode : string
+  - label : string
+  - types : AccountType[]
+}
+
+class Order {
+  - orderId : int
+  - uuid : UUID
+  - orderNumber : string
+  - status : string
+  - paymentStatus : string
+  - shipmentStatus : string
+  - paymentMethod : string
+  - currency : string
+  - subTotal : decimal
+  - discountAmount : decimal
+  - shippingFeeExclTax : decimal
+  - totalTaxAmount : decimal
+  - grandTotal : decimal
+}
+
+class OrderItem {
+  - orderItemId : int
+  - productSku : string
+  - productName : string
+  - qty : int
+  - finalPrice : decimal
+  - lineTotal : decimal
+}
+
+class Customer {
+  - customerId : int
+  - email : string
+  - fullName : string
+  - status : int
+}
+
+class AdminUser {
+  - adminUserId : int
+  - email : string
+  - fullName : string
+  - status : boolean
+}
+
+class AccountService <<service>> {
+  + createAccount(data) : AccountingAccount
+  + updateAccount(uuid, data) : AccountingAccount
+  + deleteAccount(uuid) : void
+}
+
+class JournalService <<service>> {
+  + createJournalEntry(data, adminId) : JournalEntry
+  + insertJournalEntry(conn, header, lines) : JournalEntry
+  + deleteJournalEntry(uuid) : void
+}
+
+class PostingService <<service>> {
+  + postOrderSale(orderId) : void
+  + postOrderPaymentStatus(orderId, status) : void
+  - saleDrafts(order, accounts) : LineDraft[]
+  - toLines(drafts) : JournalLine[]
+}
+
+class SettingsService <<service>> {
+  + getAccountingSettings() : AccountingSettings
+  + resolveRoleAccounts(settings) : Map
+  + formatEntryNumber(id, prefix) : string
+}
+
+JournalEntry "1" *-- "2..*" JournalLine : contains
+JournalLine "0..*" --> "1" AccountingAccount : posts to
+AccountingAccount --> AccountType
+AccountingAccount --> NormalBalance
+JournalEntry --> SourceEvent
+JournalEntry "0..*" ..> "0..1" Order : source
+JournalEntry "0..*" --> "0..1" AdminUser : createdBy
+Order "1" *-- "1..*" OrderItem
+Order "0..*" --> "0..1" Customer
+AccountingSettings "1" o-- "8" AccountRole
+AccountRole "0..*" ..> "1" AccountingAccount : maps to
+
+AccountService ..> AccountingAccount
+JournalService ..> JournalEntry
+PostingService ..> Order : reads
+PostingService ..> JournalService : uses
+PostingService ..> SettingsService : uses
+SettingsService ..> AccountingSettings
+@enduml

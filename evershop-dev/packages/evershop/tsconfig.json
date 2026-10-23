@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "module": "NodeNext",
+    "target": "ES2018",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "declaration": true,
+    "sourceMap": true,
+    "allowJs": true,
+    "checkJs": false,
+    "jsx": "react",
+    "outDir": "./dist",
+    "resolveJsonModule": true,
+    "allowSyntheticDefaultImports": true,
+    "allowArbitraryExtensions": true,
+    "strictNullChecks": true,
+    "isolatedModules": false,
+    "baseUrl": ".",
+    "rootDir": "..",
+    "moduleResolution": "node16",
+    "paths": {
+      "@components/*": ["./src/components/*"],
+      "@evershop/evershop/*": ["./src/*"],
+      "@evershop/postgres-query-builder": ["../postgres-query-builder/src/index.ts"]
+    }
+  },
+  "include": ["src", "../postgres-query-builder/src"]
+}

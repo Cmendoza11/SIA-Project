@@ -1,0 +1,56 @@
+@startuml 03-data-flow-diagram
+!include _style.iuml
+skinparam usecase {
+  BorderColor black
+  BackgroundColor white
+}
+
+title Vertex Commerce Inc. - Data Flow Diagram (Level 1, Decision Support)
+
+rectangle "Customer" as E1
+rectangle "Accountant /\nFinance Staff" as E2
+rectangle "Operations Staff" as E3
+rectangle "Management" as E4
+rectangle "Payment Gateway\n(Stripe / PayPal)" as E5
+
+usecase "1.0\nPlace Order" as P1
+usecase "2.0\nRecord Payment\nStatus" as P2
+usecase "3.0\nPost Journal\nEntries" as P3
+usecase "4.0\nMaintain Chart\nof Accounts" as P4
+usecase "5.0\nConfigure\nAccounting Settings" as P5
+usecase "6.0\nProduce Ledger\nSummaries" as P6
+
+database "D1 Orders" as D1
+database "D2 Event Queue" as D2
+database "D3 Journal Entries\n& Lines" as D3
+database "D4 Chart of\nAccounts" as D4
+database "D5 Settings" as D5
+
+E1 --> P1 : order details, address,\npayment method
+P1 --> D1 : new order
+P1 --> D2 : order_placed
+P1 --> E1 : order confirmation
+
+E5 --> P2 : capture / refund result
+E3 --> P2 : COD collected,\ncancellation
+P2 --> D1 : payment_status
+P2 --> D2 : payment status event
+
+D2 --> P3 : pending events
+D1 --> P3 : order totals
+D5 --> P3 : account mapping,\nauto-post flag
+D4 --> P3 : active accounts
+P3 --> D3 : balanced entry
+E2 --> P3 : manual entry
+
+E2 --> P4 : account code, name, type
+P4 --> D4 : account record
+
+E2 --> P5 : company info, currency,\nprefix, mapping
+P5 --> D5 : accounting settings
+
+D3 --> P6 : debits, credits
+D4 --> P6 : account types
+P6 --> E4 : account balances,\nrevenue and cash position
+P6 --> E2 : journal listing
+@enduml

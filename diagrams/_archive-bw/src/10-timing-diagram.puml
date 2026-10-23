@@ -1,0 +1,50 @@
+@startuml 10-timing-diagram
+!include _style.iuml
+scale 1 as 90 pixels
+title Vertex Commerce Inc. - Timing Diagram (COD Order #10001 from Checkout to Ledger)
+
+robust "Staff activity" as ST
+robust "Order payment_status" as PS
+robust "Event record" as EV
+robust "Journal entries" as JE
+
+@0
+ST is idle
+PS is none
+EV is none
+JE is "0 entries"
+
+@1
+PS is pending
+EV is pending
+
+@2
+EV is processing
+
+@3
+EV is completed
+JE is "JE-000001 (Sale)"
+
+@4
+EV is none
+ST is "delivering parcel"
+
+@8
+ST is "marking COD paid"
+PS is paid
+EV is pending
+
+@9
+EV is processing
+
+@10
+EV is completed
+JE is "JE-000002 (Payment)"
+ST is idle
+
+@11
+EV is none
+
+PS@1 <-> @3 : sale posted
+PS@8 <-> @10 : payment posted
+@enduml

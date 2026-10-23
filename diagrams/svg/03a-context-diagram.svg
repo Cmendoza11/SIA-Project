@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="880" viewBox="0 0 950 880" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<defs>
+  <marker id="m-arrow" viewBox="0 0 11 11" refX="0" refY="5.5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.8 L11,5.5 L0,10.2 Z" fill="#334155"/></marker>
+  <marker id="m-open" viewBox="0 0 12 12" refX="11.4" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0.8,0.8 L11.4,6 L0.8,11.2" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter"/></marker>
+  <marker id="m-tri" viewBox="0 0 14 16" refX="0" refY="8" markerWidth="14" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0.7,0.8 L13.4,8 L0.7,15.2 Z" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/></marker>
+  <marker id="m-triF" viewBox="0 0 14 16" refX="0" refY="8" markerWidth="14" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0.7,0.8 L13.4,8 L0.7,15.2 Z" fill="#334155" stroke="#334155" stroke-width="1.2"/></marker>
+  <marker id="m-diamond" viewBox="0 0 18 12" refX="0" refY="6" markerWidth="18" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0.6,6 L9,0.8 L17.4,6 L9,11.2 Z" fill="#334155" stroke="#334155" stroke-width="1.2"/></marker>
+  <marker id="m-diamondO" viewBox="0 0 18 12" refX="0" refY="6" markerWidth="18" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0.6,6 L9,0.8 L17.4,6 L9,11.2 Z" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="32" y="42.0" font-size="23" fill="#0F2E4C" text-anchor="start" font-weight="bold">Context Diagram — DFD Level 0</text>
+<text x="32" y="64.0" font-size="13" fill="#5B6B7F" text-anchor="start">Vertex Commerce Inc.  ·  Accounting-Centered ERP built on EverShop 2.1.3</text>
+<line x1="32" y1="78" x2="918" y2="78" stroke="#CBD5E1" stroke-width="1.2"/>
+<line x1="32" y1="846" x2="918" y2="846" stroke="#E2E8F0" stroke-width="1"/>
+<text x="32" y="865.0" font-size="11" fill="#5B6B7F" text-anchor="start">Notation: Gane &amp; Sarson. One process for the whole system; every external entity and data flow of Level 1.</text>
+<path d="M210.0,205.0 L395.0,205.0 L395.0,319.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-arrow)"/>
+<path d="M445.0,330.0 L445.0,135.0 L221.0,135.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-arrow)"/>
+<path d="M505.0,330.0 L505.0,135.0 L729.0,135.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-arrow)"/>
+<path d="M740.0,205.0 L555.0,205.0 L555.0,319.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-arrow)"/>
+<path d="M210.0,405.0 L344.0,405.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-arrow)"/>
+<path d="M355.0,455.0 L221.0,455.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-arrow)"/>
+<path d="M740.0,405.0 L606.0,405.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-arrow)"/>
+<path d="M595.0,455.0 L729.0,455.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-arrow)"/>
+<path d="M475.0,530.0 L475.0,679.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-arrow)"/>
+<rect x="355" y="330" width="240" height="200" rx="12" fill="#FFF3E2" stroke="#C26A00" stroke-width="1.6"/>
+<path d="M355,354 H595" stroke="#C26A00" stroke-width="1.3"/>
+<rect x="45" y="115" width="170" height="120" fill="#2F5C8F" fill-opacity="0.85"/>
+<rect x="40" y="110" width="170" height="120" fill="#D3E4F6" stroke="#2F5C8F" stroke-width="1.5"/>
+<rect x="745" y="115" width="170" height="120" fill="#6B46C1" fill-opacity="0.85"/>
+<rect x="740" y="110" width="170" height="120" fill="#E1D5F7" stroke="#6B46C1" stroke-width="1.5"/>
+<rect x="45" y="380" width="170" height="110" fill="#2F5C8F" fill-opacity="0.85"/>
+<rect x="40" y="375" width="170" height="110" fill="#D3E4F6" stroke="#2F5C8F" stroke-width="1.5"/>
+<rect x="745" y="380" width="170" height="110" fill="#C26A00" fill-opacity="0.85"/>
+<rect x="740" y="375" width="170" height="110" fill="#FFE0B5" stroke="#C26A00" stroke-width="1.5"/>
+<rect x="395" y="695" width="170" height="110" fill="#2E7D4F" fill-opacity="0.85"/>
+<rect x="390" y="690" width="170" height="110" fill="#CBEBD7" stroke="#2E7D4F" stroke-width="1.5"/>
+<text x="475" y="347.0" font-size="12.5" fill="#4F2C00" text-anchor="middle" font-weight="bold">0</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiNDMjZBMDAiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItYnVpbGRpbmctc3RvcmUiCj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNMyAyMWwxOCAwIiAvPgogIDxwYXRoIGQ9Ik0zIDd2MWEzIDMgMCAwIDAgNiAwdi0xbTAgMWEzIDMgMCAwIDAgNiAwdi0xbTAgMWEzIDMgMCAwIDAgNiAwdi0xaC0xOGwyIC00aDE0bDIgNCIgLz4KICA8cGF0aCBkPSJNNSAyMWwwIC0xMC4xNSIgLz4KICA8cGF0aCBkPSJNMTkgMjFsMCAtMTAuMTUiIC8+CiAgPHBhdGggZD0iTTkgMjF2LTRhMiAyIDAgMCAxIDIgLTJoMmEyIDIgMCAwIDEgMiAydjQiIC8+Cjwvc3ZnPg==" x="465" y="414" width="20" height="20"/>
+<text x="475" y="452.0" font-size="11.5" fill="#4F2C00" text-anchor="middle" font-weight="bold" letter-spacing="0.3">VERTEX COMMERCE</text>
+<text x="475" y="467.0" font-size="11.5" fill="#4F2C00" text-anchor="middle" font-weight="bold" letter-spacing="0.3">ERP</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiMyRjVDOEYiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItc2hvcHBpbmctY2FydCIKPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik02IDE5bS0yIDBhMiAyIDAgMSAwIDQgMGEyIDIgMCAxIDAgLTQgMCIgLz4KICA8cGF0aCBkPSJNMTcgMTltLTIgMGEyIDIgMCAxIDAgNCAwYTIgMiAwIDEgMCAtNCAwIiAvPgogIDxwYXRoIGQ9Ik0xNyAxN2gtMTF2LTE0aC0yIiAvPgogIDxwYXRoIGQ9Ik02IDVsMTQgMWwtMSA3aC0xMyIgLz4KPC9zdmc+" x="112" y="145.5" width="26" height="26"/>
+<text x="125" y="191.5" font-size="11.5" fill="#15304D" text-anchor="middle" font-weight="bold" letter-spacing="0.3">CUSTOMER</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiM2QjQ2QzEiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItYnVpbGRpbmctYmFuayIKPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0zIDIxbDE4IDAiIC8+CiAgPHBhdGggZD0iTTMgMTBsMTggMCIgLz4KICA8cGF0aCBkPSJNNSA2bDcgLTNsNyAzIiAvPgogIDxwYXRoIGQ9Ik00IDEwbDAgMTEiIC8+CiAgPHBhdGggZD0iTTIwIDEwbDAgMTEiIC8+CiAgPHBhdGggZD0iTTggMTRsMCAzIiAvPgogIDxwYXRoIGQ9Ik0xMiAxNGwwIDMiIC8+CiAgPHBhdGggZD0iTTE2IDE0bDAgMyIgLz4KPC9zdmc+" x="812" y="138" width="26" height="26"/>
+<text x="825" y="184.0" font-size="11.5" fill="#31205C" text-anchor="middle" font-weight="bold" letter-spacing="0.3">PAYMENT GATEWAY</text>
+<text x="825" y="199.0" font-size="11.5" fill="#31205C" text-anchor="middle" font-weight="bold" letter-spacing="0.3">(STRIPE / PAYPAL)</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiMyRjVDOEYiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItdHJ1Y2stZGVsaXZlcnkiCj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNNyAxN20tMiAwYTIgMiAwIDEgMCA0IDBhMiAyIDAgMSAwIC00IDAiIC8+CiAgPHBhdGggZD0iTTE3IDE3bS0yIDBhMiAyIDAgMSAwIDQgMGEyIDIgMCAxIDAgLTQgMCIgLz4KICA8cGF0aCBkPSJNNSAxN2gtMnYtNG0tMSAtOGgxMXYxMm0tNCAwaDZtNCAwaDJ2LTZoLThtMCAtNWg1bDMgNSIgLz4KICA8cGF0aCBkPSJNMyA5bDQgMCIgLz4KPC9zdmc+" x="112" y="398" width="26" height="26"/>
+<text x="125" y="444.0" font-size="11.5" fill="#15304D" text-anchor="middle" font-weight="bold" letter-spacing="0.3">OPERATIONS</text>
+<text x="125" y="459.0" font-size="11.5" fill="#15304D" text-anchor="middle" font-weight="bold" letter-spacing="0.3">STAFF</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiNDMjZBMDAiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItY2FsY3VsYXRvciIKPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik00IDNtMCAyYTIgMiAwIDAgMSAyIC0yaDEyYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxIC0yIDJoLTEyYTIgMiAwIDAgMSAtMiAtMnoiIC8+CiAgPHBhdGggZD0iTTggN20wIDFhMSAxIDAgMCAxIDEgLTFoNmExIDEgMCAwIDEgMSAxdjFhMSAxIDAgMCAxIC0xIDFoLTZhMSAxIDAgMCAxIC0xIC0xeiIgLz4KICA8cGF0aCBkPSJNOCAxNGwwIC4wMSIgLz4KICA8cGF0aCBkPSJNMTIgMTRsMCAuMDEiIC8+CiAgPHBhdGggZD0iTTE2IDE0bDAgLjAxIiAvPgogIDxwYXRoIGQ9Ik04IDE3bDAgLjAxIiAvPgogIDxwYXRoIGQ9Ik0xMiAxN2wwIC4wMSIgLz4KICA8cGF0aCBkPSJNMTYgMTdsMCAuMDEiIC8+Cjwvc3ZnPg==" x="812" y="398" width="26" height="26"/>
+<text x="825" y="444.0" font-size="11.5" fill="#4F2C00" text-anchor="middle" font-weight="bold" letter-spacing="0.3">ACCOUNTANT /</text>
+<text x="825" y="459.0" font-size="11.5" fill="#4F2C00" text-anchor="middle" font-weight="bold" letter-spacing="0.3">FINANCE</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiMyRTdENEYiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItcHJlc2VudGF0aW9uLWFuYWx5dGljcyIKPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik05IDEydi00IiAvPgogIDxwYXRoIGQ9Ik0xNSAxMnYtMiIgLz4KICA8cGF0aCBkPSJNMTIgMTJ2LTEiIC8+CiAgPHBhdGggZD0iTTMgNGgxOCIgLz4KICA8cGF0aCBkPSJNNCA0djEwYTIgMiAwIDAgMCAyIDJoMTJhMiAyIDAgMCAwIDIgLTJ2LTEwIiAvPgogIDxwYXRoIGQ9Ik0xMiAxNnY0IiAvPgogIDxwYXRoIGQ9Ik05IDIwaDYiIC8+Cjwvc3ZnPg==" x="462" y="720.5" width="26" height="26"/>
+<text x="475" y="766.5" font-size="11.5" fill="#123D25" text-anchor="middle" font-weight="bold" letter-spacing="0.3">MANAGEMENT</text>
+<rect x="295.9" y="255.0" width="91.1" height="31.6" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="383" y="268.0" font-size="11" fill="#1E293B" text-anchor="end">order details,</text><text x="383" y="282.3" font-size="11" fill="#1E293B" text-anchor="end">payment method</text>
+<rect x="244.5" y="109.0" width="167.1" height="17.3" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="328" y="122.0" font-size="11" fill="#1E293B" text-anchor="middle">order confirmation, order status</text>
+<rect x="557.4" y="109.0" width="129.2" height="17.3" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="622" y="122.0" font-size="11" fill="#1E293B" text-anchor="middle">capture / refund request</text>
+<rect x="563.0" y="255.0" width="108.7" height="31.6" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="567" y="268.0" font-size="11" fill="#1E293B" text-anchor="start">payment result</text><text x="567" y="282.3" font-size="11" fill="#1E293B" text-anchor="start">(captured, refunded)</text>
+<rect x="234.4" y="367.0" width="95.2" height="31.6" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="282" y="380.0" font-size="11" fill="#1E293B" text-anchor="middle">COD paid, cancel,</text><text x="282" y="394.3" font-size="11" fill="#1E293B" text-anchor="middle">refund, shipment</text>
+<rect x="239.2" y="462.0" width="85.7" height="31.6" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="282" y="475.0" font-size="11" fill="#1E293B" text-anchor="middle">order list,</text><text x="282" y="489.3" font-size="11" fill="#1E293B" text-anchor="middle">payment status</text>
+<rect x="620.3" y="367.0" width="95.3" height="31.6" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="668" y="380.0" font-size="11" fill="#1E293B" text-anchor="middle">accounts, manual</text><text x="668" y="394.3" font-size="11" fill="#1E293B" text-anchor="middle">entries, settings</text>
+<rect x="620.7" y="462.0" width="94.7" height="31.6" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="668" y="475.0" font-size="11" fill="#1E293B" text-anchor="middle">journal listing,</text><text x="668" y="489.3" font-size="11" fill="#1E293B" text-anchor="middle">account balances</text>
+<rect x="483.0" y="592.0" width="170.9" height="31.6" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="487" y="605.0" font-size="11" fill="#1E293B" text-anchor="start">balances, revenue, cash position</text><text x="487" y="619.3" font-size="11" fill="#1E293B" text-anchor="start">(decision support reports)</text>
+<text x="40" y="836.0" font-size="11.5" fill="#5B6B7F" text-anchor="start" font-weight="bold">Legend</text>
+<rect x="100" y="824" width="22" height="16" rx="0" fill="#EAF2FB" stroke="#2F5C8F" stroke-width="1.3"/>
+<text x="130" y="836.0" font-size="11.5" fill="#1E293B" text-anchor="start">External entity</text>
+<rect x="250" y="824" width="22" height="16" rx="5" fill="#FFF3E2" stroke="#C26A00" stroke-width="1.3"/>
+<text x="280" y="836.0" font-size="11.5" fill="#1E293B" text-anchor="start">Process (whole system)</text>
+<path d="M440.0,832.0 L467.0,832.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-arrow)"/>
+<text x="488" y="836.0" font-size="11.5" fill="#1E293B" text-anchor="start">Data flow</text>
+</svg>

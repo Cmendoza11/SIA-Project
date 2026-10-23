@@ -1,0 +1,61 @@
+@startuml 15-component-diagram
+!include _style.iuml
+skinparam componentStyle uml2
+title Vertex Commerce Inc. - Component Diagram
+
+package "Presentation" {
+  component [Admin Panel UI] as adui
+  component [Storefront UI] as sfui
+}
+
+package "EverShop Core" {
+  component [Router / Middleware] as router
+  component [GraphQL] as gql
+  component [Auth] as auth
+  component [Setting] as setting
+  component [Event Bus] as bus
+  component [Hook Registry] as hooks
+}
+
+package "ERP Core" {
+  component [Accounting] as accounting
+}
+
+package "Commerce Modules" {
+  component [Checkout] as checkout
+  component [OMS] as oms
+  component [COD / Stripe / PayPal] as pay
+  component [Catalog] as catalog
+  component [Customer] as customer
+}
+
+package "Data Access" {
+  component [postgres-query-builder] as pqb
+  database "PostgreSQL" as pg
+}
+
+adui -down-> router : HTTP
+sfui -down-> router : HTTP
+adui -down-> gql : GraphQL queries
+router -right-> auth : verify session
+
+router -down-> accounting : /api/accounting/*
+router -down-> checkout : /api/carts, /api/orders
+router -down-> oms : /api/orders/*
+
+gql -down-> accounting : accounting types\n(admin schema)
+accounting -up-> setting : getSetting()
+accounting -up-> bus : subscribes order_placed,\naccounting_payment_status_changed
+accounting -up-> hooks : hookAfter(changePaymentStatus)
+
+checkout -up-> bus : emit order_placed
+pay -right-> oms : updatePaymentStatus()
+oms -up-> hooks : runs hooks
+
+accounting -down-> pqb : SQL
+checkout -down-> pqb : SQL
+oms -down-> pqb : SQL
+catalog -down-> pqb : SQL
+customer -down-> pqb : SQL
+pqb -right-> pg
+@enduml

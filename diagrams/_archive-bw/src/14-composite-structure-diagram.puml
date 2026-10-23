@@ -1,0 +1,42 @@
+@startuml 14-composite-structure-diagram
+!include _style.iuml
+skinparam componentStyle rectangle
+title Vertex Commerce Inc. - Composite Structure Diagram (Accounting Module)
+
+component "AccountingModule" as M {
+  portin "restPort" as p_rest
+  portin "graphqlPort" as p_gql
+  portin "eventPort" as p_evt
+  portin "hookPort" as p_hook
+  portout "dbPort" as p_db
+  portout "settingPort" as p_set
+
+  component "api : RestHandlers [5]" as api
+  component "resolvers : GraphQLResolvers" as res
+  component "bootstrap : PaymentStatusHook" as boot
+  component "subscribers : EventSubscribers [2]" as subs
+  component "accounts : AccountService" as accs
+  component "journal : JournalService" as jrn
+  component "posting : PostingService" as post
+  component "settings : SettingsService" as sets
+  component "pages : AdminPages [7]" as pages
+}
+
+p_rest --> api
+p_gql --> res
+p_evt --> subs
+p_hook --> boot
+
+api --> accs
+api --> jrn
+res --> sets
+pages ..> res : query
+subs --> post
+post --> jrn
+post --> sets
+accs --> p_db
+jrn --> p_db
+res --> p_db
+sets --> p_set
+boot ..> p_db : emit event\n(same transaction)
+@enduml

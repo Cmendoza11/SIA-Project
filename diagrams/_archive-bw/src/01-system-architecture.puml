@@ -1,0 +1,55 @@
+@startuml 01-system-architecture
+!include _style.iuml
+skinparam linetype ortho
+title Vertex Commerce Inc. - System Architecture (Accounting-Centered ERP on EverShop 2.1.3)
+
+rectangle "Users" as users {
+  actor "Customer" as cust
+  actor "Accountant /\nFinance Staff" as acct
+  actor "Operations Staff\n(CX, Warehouse)" as ops
+  actor "System\nAdministrator" as sysad
+}
+
+rectangle "Presentation Layer" as pres {
+  rectangle "Storefront\nReact 18 SSR + hydration\n/, /product, /cart, /checkout" as store
+  rectangle "Admin Panel\nReact 18 SSR, /admin\n(lands on Accounting)" as admin
+}
+
+rectangle "Application Layer - Node.js 20 + Express (Docker container)" as app {
+  rectangle "Request Handling\n----\nRouter (route.json)\nMiddleware pipeline\nREST API /api/*\nGraphQL API (admin + storefront)" as req
+
+  rectangle "Commerce Modules\n----\nCatalog, Checkout, Customer\nOMS (orders, payments, shipments)\nPromotion, Tax\nCOD, Stripe, PayPal" as com
+
+  rectangle "Platform Services\n----\nEvent bus + subscribers\nHooks and registry\nAuth (admin sessions)\nSetting service\n----\nreceives order_placed and\nchangePaymentStatus, forwards\naccounting events" as plat
+
+  rectangle "Accounting Module (core of the ERP)\n----\nChart of Accounts\nJournal Entries\nAutomatic Posting Service\nAccounting Settings" as accmod
+}
+
+rectangle "Data Layer" as data {
+  database "PostgreSQL\n----\norder, product, customer\naccounting_account\naccounting_journal_entry\naccounting_journal_line\nsetting, event" as pg
+  storage "Local File Storage\n(media/)" as media
+}
+
+rectangle "External Services" as ext {
+  rectangle "Stripe" as stripe
+  rectangle "PayPal" as paypal
+  rectangle "SMTP Mail" as smtp
+}
+
+cust -down-> store : HTTPS
+acct -down-> admin : HTTPS
+ops -down-> admin : HTTPS
+sysad -down-> admin : HTTPS
+store -down-> req
+admin -down-> req
+req -down-> com : REST / GraphQL
+req -down-> accmod : REST / GraphQL
+com -right-> plat
+plat -right-> accmod
+accmod -down-> pg : SQL
+com -down-> pg : SQL
+com -down-> media
+com -down-> stripe
+com -down-> paypal
+plat -down-> smtp
+@enduml

@@ -1,0 +1,7 @@
+{
+  "methods": [
+    "POST"
+  ],
+  "path": "/accounting/journal-entries",
+  "access": "private"
+}

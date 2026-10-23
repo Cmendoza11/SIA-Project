@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="1190" viewBox="0 0 950 1190" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<defs>
+  <marker id="m-arrow" viewBox="0 0 11 11" refX="0" refY="5.5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.8 L11,5.5 L0,10.2 Z" fill="#334155"/></marker>
+  <marker id="m-open" viewBox="0 0 12 12" refX="11.4" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0.8,0.8 L11.4,6 L0.8,11.2" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter"/></marker>
+  <marker id="m-tri" viewBox="0 0 14 16" refX="0" refY="8" markerWidth="14" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0.7,0.8 L13.4,8 L0.7,15.2 Z" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/></marker>
+  <marker id="m-triF" viewBox="0 0 14 16" refX="0" refY="8" markerWidth="14" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0.7,0.8 L13.4,8 L0.7,15.2 Z" fill="#334155" stroke="#334155" stroke-width="1.2"/></marker>
+  <marker id="m-diamond" viewBox="0 0 18 12" refX="0" refY="6" markerWidth="18" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0.6,6 L9,0.8 L17.4,6 L9,11.2 Z" fill="#334155" stroke="#334155" stroke-width="1.2"/></marker>
+  <marker id="m-diamondO" viewBox="0 0 18 12" refX="0" refY="6" markerWidth="18" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0.6,6 L9,0.8 L17.4,6 L9,11.2 Z" fill="#FFFFFF" stroke="#334155" stroke-width="1.3"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<rect x="16" y="88" width="918" height="1032" fill="#FFFFFF" stroke="#475569" stroke-width="1.4"/>
+<path d="M16,88 H99.13625 V102 L90.13625,112 H16 Z" fill="#E8EEF5" stroke="#475569" stroke-width="1.4"/>
+<text x="24" y="105.0" font-size="12.5" fill="#1E293B" text-anchor="start" font-weight="bold">stm  Order</text>
+<text x="36" y="1146.0" font-size="11.5" fill="#5B6B7F" text-anchor="start" font-weight="bold">Legend</text>
+<path d="M90.3604,1141 H124.3604" stroke="#334155" stroke-width="1.5" marker-end="url(#m-arrow)"/>
+<text x="145.3604" y="1145.5" font-size="11.5" fill="#1E293B" text-anchor="start">Transition — event [guard] / effect</text>
+<rect x="342.5303999999999" y="1134" width="22" height="14" rx="3" fill="#EAF2FB" stroke="#2F5C8F" stroke-width="1.3"/>
+<text x="372.5303999999999" y="1145.5" font-size="11.5" fill="#1E293B" text-anchor="start">Open</text>
+<rect x="416.06039999999985" y="1134" width="22" height="14" rx="3" fill="#E8F6F7" stroke="#0E7C86" stroke-width="1.3"/>
+<text x="446.06039999999985" y="1145.5" font-size="11.5" fill="#1E293B" text-anchor="start">In progress</text>
+<rect x="522.2503999999999" y="1134" width="22" height="14" rx="3" fill="#E9F6EE" stroke="#2E7D4F" stroke-width="1.3"/>
+<text x="552.2503999999999" y="1145.5" font-size="11.5" fill="#1E293B" text-anchor="start">Fulfilled</text>
+<rect x="612.3403999999999" y="1134" width="22" height="14" rx="3" fill="#F3EEFC" stroke="#6B46C1" stroke-width="1.3"/>
+<text x="642.3403999999999" y="1145.5" font-size="11.5" fill="#1E293B" text-anchor="start">Refunded</text>
+<rect x="708.2954" y="1134" width="22" height="14" rx="3" fill="#FDEEED" stroke="#B42318" stroke-width="1.3"/>
+<text x="738.2954" y="1145.5" font-size="11.5" fill="#1E293B" text-anchor="start">Canceled</text>
+<text x="32" y="42.0" font-size="23" fill="#0F2E4C" text-anchor="start" font-weight="bold">State Machine Diagram — Order and its Ledger Postings</text>
+<text x="32" y="64.0" font-size="13" fill="#5B6B7F" text-anchor="start">Vertex Commerce Inc.  ·  Accounting-Centered ERP built on EverShop 2.1.3</text>
+<line x1="32" y1="78" x2="918" y2="78" stroke="#CBD5E1" stroke-width="1.2"/>
+<line x1="32" y1="1156" x2="918" y2="1156" stroke="#E2E8F0" stroke-width="1"/>
+<text x="32" y="1175.0" font-size="11" fill="#5B6B7F" text-anchor="start">Basis: oms psoMapping (payment × shipment → order status), cod/stripe/paypal status hooks, accounting/services/posting/postOrderEntries.ts.</text>
+<path d="M475.0,138.0 L475.0,159.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-arrow)"/>
+<path d="M675.0,200.0 L745.0,200.0 L745.0,248.0 L686.0,248.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-arrow)"/>
+<path d="M275.0,240.0 L135.0,240.0 L135.0,609.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-arrow)"/>
+<path d="M420.0,270.0 L420.0,389.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-arrow)"/>
+<path d="M580.0,270.0 L580.0,389.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-arrow)"/>
+<path d="M300.0,500.0 L300.0,690.0 L251.0,690.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-arrow)"/>
+<path d="M460.0,500.0 L460.0,689.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-arrow)"/>
+<path d="M675.0,460.0 L810.0,460.0 L810.0,889.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-arrow)"/>
+<path d="M590.0,735.0 L700.0,735.0 L700.0,889.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-arrow)"/>
+<path d="M135.0,720.0 L135.0,1049.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-arrow)"/>
+<path d="M735.0,1000.0 L735.0,1049.0" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="miter" stroke-linecap="butt" marker-end="url(#m-arrow)"/>
+<circle cx="475" cy="128" r="10" fill="#1E293B"/>
+<rect x="275" y="170" width="400" height="100" rx="14" fill="#EAF2FB" stroke="#2F5C8F" stroke-width="1.6"/>
+<line x1="275" y1="203" x2="675" y2="203" stroke="#2F5C8F" stroke-width="1.1"/>
+<rect x="275" y="400" width="400" height="100" rx="14" fill="#E8F6F7" stroke="#0E7C86" stroke-width="1.6"/>
+<line x1="275" y1="433" x2="675" y2="433" stroke="#0E7C86" stroke-width="1.1"/>
+<rect x="330" y="700" width="260" height="70" rx="14" fill="#E9F6EE" stroke="#2E7D4F" stroke-width="1.6"/>
+<line x1="330" y1="733" x2="590" y2="733" stroke="#2E7D4F" stroke-width="1.1"/>
+<rect x="600" y="900" width="270" height="100" rx="14" fill="#F3EEFC" stroke="#6B46C1" stroke-width="1.6"/>
+<line x1="600" y1="933" x2="870" y2="933" stroke="#6B46C1" stroke-width="1.1"/>
+<rect x="30" y="620" width="210" height="100" rx="14" fill="#FDEEED" stroke="#B42318" stroke-width="1.6"/>
+<line x1="30" y1="653" x2="240" y2="653" stroke="#B42318" stroke-width="1.1"/>
+<circle cx="135" cy="1072" r="12" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.6"/><circle cx="135" cy="1072" r="7.5" fill="#1E293B"/>
+<circle cx="735" cy="1072" r="12" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.6"/><circle cx="735" cy="1072" r="7.5" fill="#1E293B"/>
+<path d="M200,900 H548 L560,912 V998 H200 Z" fill="#FFFBE8" stroke="#B08D00" stroke-width="1.3"/><path d="M548,900 V912 H560" fill="none" stroke="#B08D00" stroke-width="1.3"/>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiMyRjVDOEYiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItZmlsZS1wbHVzIgo+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTE0IDN2NGExIDEgMCAwIDAgMSAxaDQiIC8+CiAgPHBhdGggZD0iTTE3IDIxaC0xMGEyIDIgMCAwIDEgLTIgLTJ2LTE0YTIgMiAwIDAgMSAyIC0yaDdsNSA1djExYTIgMiAwIDAgMSAtMiAyeiIgLz4KICA8cGF0aCBkPSJNMTIgMTFsMCA2IiAvPgogIDxwYXRoIGQ9Ik05IDE0bDYgMCIgLz4KPC9zdmc+" x="447.482775" y="179" width="18" height="18"/>
+<text x="488" y="193.0" font-size="13.5" fill="#15304D" text-anchor="middle" font-weight="bold">New</text>
+<text x="285" y="220.0" font-size="11.5" fill="#1E293B" text-anchor="start">payment = pending · shipment = pending</text>
+<text x="285" y="235.5" font-size="11.5" fill="#1E293B" text-anchor="start">entry [COD] / post Sale entry (Dr A/R · Cr Sales)</text>
+<text x="285" y="251.0" font-size="11.5" fill="#1E293B" text-anchor="start">online orders: Sale is posted after capture</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiMwRTdDODYiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItdHJ1Y2stZGVsaXZlcnkiCj4KICA8cGF0aCBzdHJva2U9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiIGZpbGw9Im5vbmUiLz4KICA8cGF0aCBkPSJNNyAxN20tMiAwYTIgMiAwIDEgMCA0IDBhMiAyIDAgMSAwIC00IDAiIC8+CiAgPHBhdGggZD0iTTE3IDE3bS0yIDBhMiAyIDAgMSAwIDQgMGEyIDIgMCAxIDAgLTQgMCIgLz4KICA8cGF0aCBkPSJNNSAxN2gtMnYtNG0tMSAtOGgxMXYxMm0tNCAwaDZtNCAwaDJ2LTZoLThtMCAtNWg1bDMgNSIgLz4KICA8cGF0aCBkPSJNMyA5bDQgMCIgLz4KPC9zdmc+" x="426.104175" y="409" width="18" height="18"/>
+<text x="488" y="423.0" font-size="13.5" fill="#0B3A3F" text-anchor="middle" font-weight="bold">Processing</text>
+<text x="285" y="450.0" font-size="11.5" fill="#1E293B" text-anchor="start">payment = paid / captured, or shipped unpaid</text>
+<text x="285" y="465.5" font-size="11.5" fill="#1E293B" text-anchor="start">payment captured / post Payment entry</text>
+<text x="285" y="481.0" font-size="11.5" fill="#1E293B" text-anchor="start">partial refund / manual journal entry</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiMyRTdENEYiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItY2lyY2xlLWNoZWNrIgo+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTEyIDEybS05IDBhOSA5IDAgMSAwIDE4IDBhOSA5IDAgMSAwIC0xOCAwIiAvPgogIDxwYXRoIGQ9Ik05IDEybDIgMmw0IC00IiAvPgo8L3N2Zz4=" x="412.6209" y="709" width="18" height="18"/>
+<text x="473" y="723.0" font-size="13.5" fill="#123D25" text-anchor="middle" font-weight="bold">Completed</text>
+<text x="340" y="750.0" font-size="11.5" fill="#1E293B" text-anchor="start">payment = paid · shipment = delivered</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiM2QjQ2QzEiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItYXJyb3ctYmFjay11cCIKPgogIDxwYXRoIHN0cm9rZT0ibm9uZSIgZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik05IDE0bC00IC00bDQgLTQiIC8+CiAgPHBhdGggZD0iTTUgMTBoMTFhNCA0IDAgMSAxIDAgOGgtMSIgLz4KPC9zdmc+" x="700.18805" y="909" width="18" height="18"/>
+<text x="748" y="923.0" font-size="13.5" fill="#31205C" text-anchor="middle" font-weight="bold">Closed</text>
+<text x="610" y="950.0" font-size="11.5" fill="#1E293B" text-anchor="start">payment = refunded</text>
+<text x="610" y="965.5" font-size="11.5" fill="#1E293B" text-anchor="start">entry / post Refund entry</text>
+<text x="610" y="981.0" font-size="11.5" fill="#1E293B" text-anchor="start">Dr Sales Returns, VAT · Cr Cash</text>
+<image href="data:image/svg+xml;base64,PHN2ZwogIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICB3aWR0aD0iMjQiCiAgaGVpZ2h0PSIyNCIKICB2aWV3Qm94PSIwIDAgMjQgMjQiCiAgZmlsbD0ibm9uZSIKICBzdHJva2U9IiNCNDIzMTgiCiAgc3Ryb2tlLXdpZHRoPSIxLjgiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCiAgY2xhc3M9Imljb24gaWNvbi10YWJsZXIgaWNvbnMtdGFibGVyLW91dGxpbmUgaWNvbi10YWJsZXItYmFuIgo+CiAgPHBhdGggc3Ryb2tlPSJub25lIiBkPSJNMCAwaDI0djI0SDB6IiBmaWxsPSJub25lIi8+CiAgPHBhdGggZD0iTTEyIDEybS05IDBhOSA5IDAgMSAwIDE4IDBhOSA5IDAgMSAwIC0xOCAwIiAvPgogIDxwYXRoIGQ9Ik01LjcgNS43bDEyLjYgMTIuNiIgLz4KPC9zdmc+" x="92.5322" y="629" width="18" height="18"/>
+<text x="148" y="643.0" font-size="13.5" fill="#5A130C" text-anchor="middle" font-weight="bold">Canceled</text>
+<text x="40" y="670.0" font-size="11.5" fill="#1E293B" text-anchor="start">payment = canceled</text>
+<text x="40" y="685.5" font-size="11.5" fill="#1E293B" text-anchor="start">entry / post Cancellation</text>
+<text x="40" y="701.0" font-size="11.5" fill="#1E293B" text-anchor="start">(reverses the Sale entry)</text>
+<rect x="482.0" y="141.0" width="74.4" height="17.3" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="486" y="154.0" font-size="11" fill="#1E293B" text-anchor="start" font-style="italic">order created</text>
+<rect x="752.0" y="209.0" width="89.7" height="31.6" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="756" y="222.0" font-size="11" fill="#1E293B" text-anchor="start" font-style="italic">payment failed /</text><text x="756" y="236.3" font-size="11" fill="#1E293B" text-anchor="start" font-style="italic">no posting</text>
+<rect x="141.0" y="407.0" width="103.4" height="31.6" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="145" y="420.0" font-size="11" fill="#1E293B" text-anchor="start" font-style="italic">cancel order</text><text x="145" y="434.3" font-size="11" fill="#1E293B" text-anchor="start" font-style="italic">[no payment entry]</text>
+<rect x="426.0" y="317.0" width="106.3" height="31.6" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="430" y="330.0" font-size="11" fill="#1E293B" text-anchor="start" font-style="italic">payment captured /</text><text x="430" y="344.3" font-size="11" fill="#1E293B" text-anchor="start" font-style="italic">post Payment entry</text>
+<rect x="586.0" y="317.0" width="92.6" height="31.6" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="590" y="330.0" font-size="11" fill="#1E293B" text-anchor="start" font-style="italic">shipment started</text><text x="590" y="344.3" font-size="11" fill="#1E293B" text-anchor="start" font-style="italic">[unpaid COD]</text>
+<rect x="306.0" y="583.0" width="87.6" height="45.9" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="310" y="596.0" font-size="11" fill="#1E293B" text-anchor="start" font-style="italic">cancel [paid] /</text><text x="310" y="610.3" font-size="11" fill="#1E293B" text-anchor="start" font-style="italic">warning only,</text><text x="310" y="624.6" font-size="11" fill="#1E293B" text-anchor="start" font-style="italic">manual reversal</text>
+<rect x="466.0" y="597.0" width="102.3" height="31.6" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="470" y="610.0" font-size="11" fill="#1E293B" text-anchor="start" font-style="italic">shipment delivered</text><text x="470" y="624.3" font-size="11" fill="#1E293B" text-anchor="start" font-style="italic">[paid]</text>
+<rect x="745.1" y="627.0" width="58.9" height="17.3" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="800" y="640.0" font-size="11" fill="#1E293B" text-anchor="end" font-style="italic">full refund</text>
+<rect x="706.0" y="807.0" width="58.9" height="17.3" rx="3" fill="#FFFFFF" fill-opacity="0.96"/>
+<text x="710" y="820.0" font-size="11" fill="#1E293B" text-anchor="start" font-style="italic">full refund</text>
+<text x="210" y="918.0" font-size="11.5" fill="#3D3200" text-anchor="start" font-weight="bold">How the ledger follows the order</text>
+<text x="210" y="933.0" font-size="11.5" fill="#3D3200" text-anchor="start">Order status = payment status × shipment status.</text>
+<text x="210" y="948.0" font-size="11.5" fill="#3D3200" text-anchor="start">Postings come from order_placed and</text>
+<text x="210" y="963.0" font-size="11.5" fill="#3D3200" text-anchor="start">accounting_payment_status_changed; one entry</text>
+<text x="210" y="978.0" font-size="11.5" fill="#3D3200" text-anchor="start">per order and event (unique source index).</text>
+</svg>

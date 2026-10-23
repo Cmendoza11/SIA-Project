@@ -1,0 +1,54 @@
+@startuml 11-interaction-overview-diagram
+!include _style.iuml
+title Vertex Commerce Inc. - Interaction Overview Diagram (Order Lifecycle)
+
+start
+:ref
+**sd Place Order**
+(Customer -> Storefront -> Checkout API);
+:ref
+**sd Post Sale Entry**
+(EventBus -> PostingService -> JournalService);
+
+if (payment method?) then (Stripe / PayPal)
+  :ref
+  **sd Online Payment Capture**
+  (Customer -> Gateway -> Stripe/PayPal module);
+else (Cash on Delivery)
+  :ref
+  **sd Deliver Parcel**
+  (Operations Staff -> Courier);
+  if (cash collected?) then (no)
+    :ref
+    **sd Cancel Order**
+    (Staff -> OMS cancelOrder);
+    :ref
+    **sd Post Cancellation Entry**
+    (reverse of Sale);
+    stop
+  else (yes)
+    :ref
+    **sd Mark COD Order as Paid**
+    (Staff -> /api/cod/captures);
+  endif
+endif
+
+:ref
+**sd Post Payment Entry**
+(hook -> event -> PostingService);
+
+if (customer requests full refund?) then (yes)
+  :ref
+  **sd Refund Order**
+  (Staff -> Stripe refund);
+  :ref
+  **sd Post Refund Entry**
+  (Dr Sales Returns, Output VAT / Cr Cash);
+else (no)
+endif
+
+:ref
+**sd Review Journal Entries**
+(Accountant -> Admin Panel);
+stop
+@enduml
