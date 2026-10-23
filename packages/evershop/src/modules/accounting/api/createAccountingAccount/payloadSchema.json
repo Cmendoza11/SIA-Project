@@ -1,0 +1,55 @@
+{
+  "type": "object",
+  "properties": {
+    "code": {
+      "type": "string",
+      "minLength": 1,
+      "errorMessage": {
+        "minLength": "Account code is required"
+      }
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "errorMessage": {
+        "minLength": "Account name is required"
+      }
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "asset",
+        "liability",
+        "equity",
+        "revenue",
+        "expense"
+      ]
+    },
+    "normal_balance": {
+      "type": "string",
+      "enum": [
+        "debit",
+        "credit"
+      ]
+    },
+    "description": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "status": {
+      "type": [
+        "integer",
+        "string",
+        "boolean"
+      ]
+    }
+  },
+  "additionalProperties": true,
+  "required": [
+    "code",
+    "name",
+    "type"
+  ]
+}

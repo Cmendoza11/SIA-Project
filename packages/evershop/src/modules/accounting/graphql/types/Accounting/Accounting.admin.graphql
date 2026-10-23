@@ -1,0 +1,92 @@
+type AccountingAccountType {
+  value: String!
+  label: String!
+  normalBalance: String!
+}
+
+type AccountingAccount {
+  accountingAccountId: Int!
+  uuid: String!
+  code: String!
+  name: String!
+  type: String!
+  typeLabel: String!
+  normalBalance: String!
+  description: String
+  status: Int!
+  totalDebit: Float!
+  totalCredit: Float!
+  balance: Float!
+  editUrl: String!
+  updateApi: String!
+  deleteApi: String!
+}
+
+type AccountingJournalLine {
+  accountingJournalLineId: Int!
+  account: AccountingAccount
+  description: String
+  debit: Float!
+  credit: Float!
+}
+
+type AccountingJournalEntry {
+  accountingJournalEntryId: Int!
+  uuid: String!
+  entryNumber: String!
+  entryDate: String!
+  reference: String
+  description: String!
+  totalDebit: Float!
+  totalCredit: Float!
+  createdAt: String
+  lines: [AccountingJournalLine]
+  source: AccountingEntrySource
+  viewUrl: String!
+  deleteApi: String!
+}
+
+type AccountingEntrySource {
+  type: String!
+  event: String!
+  label: String!
+  url: String
+}
+
+type AccountingAccountRole {
+  role: String!
+  settingName: String!
+  label: String!
+  description: String!
+  defaultCode: String!
+  types: [String]!
+  accountUuid: String
+}
+
+type AccountingSettings {
+  companyName: String
+  companyTin: String
+  companyAddress: String
+  currency: String!
+  fiscalYearStartMonth: Int!
+  entryPrefix: String!
+  autoPost: Boolean!
+  roles: [AccountingAccountRole]!
+}
+
+type AccountingJournalEntryCollection {
+  items: [AccountingJournalEntry]
+  total: Int!
+  page: Int!
+  limit: Int!
+  keyword: String
+}
+
+extend type Query {
+  accountingAccountTypes: [AccountingAccountType]
+  accountingAccount(id: ID): AccountingAccount
+  accountingAccounts(includeInactive: Boolean): [AccountingAccount]
+  accountingJournalEntry(id: ID): AccountingJournalEntry
+  accountingJournalEntries(page: Int, limit: Int, keyword: String): AccountingJournalEntryCollection
+  accountingSettings: AccountingSettings
+}
