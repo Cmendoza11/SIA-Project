@@ -1,0 +1,5 @@
+{
+  "methods": ["GET", "OPTIONS"],
+  "path": "/accounting/integration/accounts",
+  "access": "public"
+}

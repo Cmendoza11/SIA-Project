@@ -9,5 +9,8 @@ export default {
     "/node_modules/(?!(@evershop)/)"
   ],
   testMatch: ["**/dist/**/tests/**/unit/**/*.test.[jt]s"],
-  modulePathIgnorePatterns: ["<rootDir>/packages/evershop/src/"]
+  modulePathIgnorePatterns: [
+    "<rootDir>/packages/evershop/src/",
+    "<rootDir>/packages/evershop/dist\\.compiling/"
+  ]
 };

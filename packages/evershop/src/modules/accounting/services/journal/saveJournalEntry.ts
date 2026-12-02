@@ -25,7 +25,7 @@ interface JournalEntryInput {
   lines?: JournalLineInput[];
 }
 
-async function prepareLines(lines: JournalLineInput[]) {
+export async function prepareLines(lines: JournalLineInput[]) {
   if (!Array.isArray(lines) || lines.length < 2) {
     throw new AccountingValidationError(
       'A journal entry needs at least two lines'
@@ -168,7 +168,7 @@ export async function deleteJournalEntry(uuid: string) {
   }
   if (entry.source_type) {
     throw new AccountingValidationError(
-      'This entry was posted automatically from a store transaction and cannot be deleted. Record a manual adjusting entry instead.'
+      'This entry was posted automatically by the store or a connected system and cannot be deleted. Record a manual adjusting entry instead.'
     );
   }
   await del('accounting_journal_entry')

@@ -8,11 +8,13 @@ import {
   Table,
   TableBody,
   TableCell,
+  TableHead,
   TableHeader,
   TableRow
 } from '@components/common/ui/Table.js';
 import { _ } from '@evershop/evershop/lib/locale/translate/_';
 import axios from 'axios';
+import { Search } from 'lucide-react';
 import React, { useMemo, useState } from 'react';
 import { formatSignedMoney } from '../../../components/formatMoney.js';
 import './General.scss';
@@ -89,41 +91,76 @@ export default function AccountGrid({
   };
 
   return (
-    <Card>
-      <CardHeader className="flex flex-wrap gap-3">
-        <div className="w-64">
-          <Input
-            placeholder={_('Search code or name')}
-            value={keyword}
-            onChange={(e) => setKeyword(e.target.value)}
-          />
+    <Card className="ledger-card">
+      <CardHeader>
+        <div className="ledger-toolbar">
+          <div className="ledger-filters">
+            <div className="ledger-search">
+              <Search aria-hidden="true" />
+              <Input
+                aria-label={_('Search accounts')}
+                placeholder={_('Search code or name')}
+                value={keyword}
+                onChange={(e) => setKeyword(e.target.value)}
+              />
+            </div>
+            <select
+              aria-label={_('Filter by account type')}
+              className="border border-border rounded-md px-3 h-9 bg-background text-sm"
+              value={typeFilter}
+              onChange={(e) => setTypeFilter(e.target.value)}
+            >
+              <option value="">{_('All types')}</option>
+              {types.map((t) => (
+                <option key={t.value} value={t.value}>
+                  {t.label}
+                </option>
+              ))}
+            </select>
+            {(keyword || typeFilter) && (
+              <Button
+                variant="ghost"
+                onClick={() => {
+                  setKeyword('');
+                  setTypeFilter('');
+                }}
+              >
+                {_('Clear filters')}
+              </Button>
+            )}
+          </div>
+          <span className="ledger-count" aria-live="polite">
+            {_('${shown} of ${total} accounts', {
+              shown: filtered.length,
+              total: accounts.length
+            })}
+          </span>
         </div>
-        <select
-          className="border border-border rounded-md px-3 h-9 bg-background text-sm"
-          value={typeFilter}
-          onChange={(e) => setTypeFilter(e.target.value)}
-        >
-          <option value="">{_('All types')}</option>
-          {types.map((t) => (
-            <option key={t.value} value={t.value}>
-              {t.label}
-            </option>
-          ))}
-        </select>
       </CardHeader>
       <CardContent>
-        <Table>
+        <Table
+          className="ledger-table ledger-table--wide"
+          aria-label={_('Chart of Accounts')}
+        >
           <TableHeader>
             <TableRow>
-              <TableCell>{_('Code')}</TableCell>
-              <TableCell>{_('Account Name')}</TableCell>
-              <TableCell>{_('Type')}</TableCell>
-              <TableCell>{_('Normal Balance')}</TableCell>
-              <TableCell className="text-right">{_('Total Debit')}</TableCell>
-              <TableCell className="text-right">{_('Total Credit')}</TableCell>
-              <TableCell className="text-right">{_('Balance')}</TableCell>
-              <TableCell>{_('Status')}</TableCell>
-              <TableCell />
+              <TableHead scope="col">{_('Code')}</TableHead>
+              <TableHead scope="col">{_('Account Name')}</TableHead>
+              <TableHead scope="col">{_('Type')}</TableHead>
+              <TableHead scope="col">{_('Normal Balance')}</TableHead>
+              <TableHead scope="col" className="text-right">
+                {_('Total Debit')}
+              </TableHead>
+              <TableHead scope="col" className="text-right">
+                {_('Total Credit')}
+              </TableHead>
+              <TableHead scope="col" className="text-right">
+                {_('Balance')}
+              </TableHead>
+              <TableHead scope="col">{_('Status')}</TableHead>
+              <TableHead scope="col" className="text-right">
+                {_('Actions')}
+              </TableHead>
             </TableRow>
           </TableHeader>
           <TableBody>
@@ -131,7 +168,7 @@ export default function AccountGrid({
               <TableRow key={a.uuid}>
                 <TableCell className="font-mono">{a.code}</TableCell>
                 <TableCell>
-                  <a href={a.editUrl} className="hover:underline font-medium">
+                  <a href={a.editUrl} className="ledger-link">
                     {a.name}
                   </a>
                 </TableCell>
@@ -163,8 +200,10 @@ export default function AccountGrid({
           </TableBody>
         </Table>
         {filtered.length === 0 && (
-          <div className="flex w-full justify-center mt-2">
-            {_('There is no account to display')}
+          <div className="ledger-empty">
+            {accounts.length
+              ? _('No accounts match your filters.')
+              : _('No accounts yet. Select New account to add one.')}
           </div>
         )}
       </CardContent>

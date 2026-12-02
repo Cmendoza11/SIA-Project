@@ -1,36 +1,106 @@
+:root {
+  --admin-ink: #172b2a;
+  --admin-muted: #71817e;
+  --admin-line: #e6ece9;
+  --admin-canvas: #f5f8f6;
+  --admin-primary: #087f70;
+  --admin-primary-soft: #e6f4ef;
+}
+
 body {
+  color: var(--admin-ink);
+  background: var(--admin-canvas);
   font-size: 0.875rem;
+  -webkit-font-smoothing: antialiased;
 }
 
 .header {
-  height: 3.5rem;
+  height: 4rem;
   width: 100%;
-  padding: 0 1rem;
+  padding: 0 1.75rem;
   box-sizing: border-box;
   display: flex;
   position: fixed;
   top: 0;
   left: 0;
-  background-color: #fff;
-  box-shadow: 0 2px 2px -1px rgba(0, 0, 0, 0.15);
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid var(--admin-line);
+  box-shadow: 0 3px 14px rgba(28, 54, 47, 0.035);
   z-index: 1000;
+  backdrop-filter: blur(12px);
 }
+
 .content-wrapper {
-  margin-top: 3.5rem;
+  margin-top: 4rem;
   min-height: 100vh;
   .main-content {
     overflow: hidden;
-    margin-left: 15rem;
+    margin-left: 16rem;
     .main-content-inner {
-      padding: 1.25rem 1.875rem;
-      min-height: 100vh;
+      padding: 1.75rem 2.25rem;
+      min-height: calc(100vh - 4rem);
+      max-width: 1680px;
+      margin: 0 auto;
     }
   }
 }
+
+.admin-navigation {
+  width: 16rem;
+  float: left;
+  height: calc(100vh - 4rem);
+  background: #fff;
+  border-right: 1px solid var(--admin-line);
+  position: fixed;
+  left: 0;
+  top: 4rem;
+  padding: 1.1rem 0.75rem 8rem;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #d7e4de transparent;
+}
+
 .footer {
-  padding-left: 1.875rem;
-  margin-top: 1.25rem;
-  padding-bottom: 0.625rem;
-  border-top: 1px solid var(--divider);
-  padding-top: 0.625rem;
+  padding: 1rem 2.25rem;
+  margin-top: 1.5rem;
+  color: var(--admin-muted);
+  border-top: 1px solid var(--admin-line);
+}
+
+[data-slot='card'] {
+  border: 1px solid var(--admin-line);
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 5px 18px rgba(33, 63, 53, 0.045);
+}
+
+[data-slot='card-title'] { color: var(--admin-ink); font-weight: 650; }
+[data-slot='card-description'] { color: var(--admin-muted); }
+
+input:not([type='checkbox']):not([type='radio']), select, textarea {
+  border-radius: 8px;
+}
+
+button, a { transition: color 150ms ease, background-color 150ms ease, border-color 150ms ease, box-shadow 150ms ease; }
+
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 3px solid rgba(8, 127, 112, 0.2);
+  outline-offset: 2px;
+}
+
+@media (max-width: 900px) {
+  .content-wrapper .main-content { margin-left: 13rem; }
+  .admin-navigation { width: 13rem; }
+  .content-wrapper .main-content .main-content-inner { padding: 1.25rem; }
+}
+
+@media (max-width: 640px) {
+  .header { padding: 0 1rem; }
+  .admin-navigation { width: 3.75rem; padding-left: 0.35rem; padding-right: 0.35rem; }
+  .admin-navigation .root-label, .admin-navigation .nav-item a span:not(.menu-icon) { display: none; }
+  .admin-navigation .nav-item > a { justify-content: center; padding: 0; margin: 0.2rem 0; }
+  .admin-navigation .nav-item .menu-icon { padding: 0; }
+  .content-wrapper .main-content { margin-left: 3.75rem; }
+  .content-wrapper .main-content .main-content-inner { padding: 1rem 0.75rem; }
+  .footer { padding-left: 1rem; }
 }

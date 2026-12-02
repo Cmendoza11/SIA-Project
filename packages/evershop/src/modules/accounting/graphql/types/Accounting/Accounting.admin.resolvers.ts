@@ -152,7 +152,12 @@ export default {
       if (!sourceType) return null;
       const event = SOURCE_EVENT_LABELS[sourceEvent] ?? sourceEvent;
       if (sourceType !== 'order' || !UUID_PATTERN.test(sourceId ?? '')) {
-        return { type: sourceType, event: sourceEvent, label: event, url: null };
+        return {
+          type: sourceType,
+          event: sourceEvent,
+          label: sourceType === 'order' ? event : `${sourceType} · ${event}`,
+          url: null
+        };
       }
       const { rows } = await pool.query(
         'SELECT order_number FROM "order" WHERE uuid = $1',

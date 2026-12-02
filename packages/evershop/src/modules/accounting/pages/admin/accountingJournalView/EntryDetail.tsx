@@ -11,6 +11,7 @@ import {
   Table,
   TableBody,
   TableCell,
+  TableHead,
   TableHeader,
   TableRow
 } from '@components/common/ui/Table.js';
@@ -95,7 +96,7 @@ export default function EntryDetail({
   return (
     <div className="grid gap-5 grid-cols-1">
       <Card>
-        <CardHeader className="flex justify-between">
+        <CardHeader className="flex flex-wrap justify-between gap-3">
           <CardTitle>{entry.description}</CardTitle>
           {!entry.source && (
             <Button variant="destructive" onClick={remove}>
@@ -104,7 +105,7 @@ export default function EntryDetail({
           )}
         </CardHeader>
         <CardContent>
-          <div className="grid grid-cols-4 gap-4">
+          <div className="ledger-fields ledger-fields--details">
             <Field label={_('Entry No.')} value={entry.entryNumber} />
             <Field label={_('Date')} value={entry.entryDate} />
             <Field label={_('Reference')} value={entry.reference || '-'} />
@@ -136,13 +137,17 @@ export default function EntryDetail({
       </Card>
       <Card>
         <CardContent>
-          <Table>
+          <Table className="ledger-table" aria-label={_('Journal Lines')}>
             <TableHeader>
               <TableRow>
-                <TableCell>{_('Account')}</TableCell>
-                <TableCell>{_('Line Description')}</TableCell>
-                <TableCell className="text-right">{_('Debit')}</TableCell>
-                <TableCell className="text-right">{_('Credit')}</TableCell>
+                <TableHead scope="col">{_('Account')}</TableHead>
+                <TableHead scope="col">{_('Line Description')}</TableHead>
+                <TableHead scope="col" className="text-right">
+                  {_('Debit')}
+                </TableHead>
+                <TableHead scope="col" className="text-right">
+                  {_('Credit')}
+                </TableHead>
               </TableRow>
             </TableHeader>
             <TableBody>
@@ -150,7 +155,10 @@ export default function EntryDetail({
                 <TableRow key={line.accountingJournalLineId}>
                   <TableCell className={line.credit > 0 ? 'pl-10' : ''}>
                     {line.account && (
-                      <a href={line.account.editUrl} className="hover:underline">
+                      <a
+                        href={line.account.editUrl}
+                        className="hover:underline"
+                      >
                         {line.account.code} - {line.account.name}
                       </a>
                     )}

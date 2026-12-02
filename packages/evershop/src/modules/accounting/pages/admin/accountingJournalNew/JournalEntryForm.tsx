@@ -12,12 +12,13 @@ import {
   Table,
   TableBody,
   TableCell,
+  TableHead,
   TableHeader,
   TableRow
 } from '@components/common/ui/Table.js';
 import { _ } from '@evershop/evershop/lib/locale/translate/_';
 import axios from 'axios';
-import { Trash2 } from 'lucide-react';
+import { Plus, Trash2 } from 'lucide-react';
 import React, { useEffect, useState } from 'react';
 import { formatMoney } from '../../../components/formatMoney.js';
 import './General.scss';
@@ -134,7 +135,7 @@ export default function JournalEntryForm({
           <CardTitle>{_('Entry Details')}</CardTitle>
         </CardHeader>
         <CardContent>
-          <div className="grid grid-cols-3 gap-4">
+          <div className="ledger-fields ledger-fields--details">
             <label className="grid gap-1 text-sm">
               <span className="font-medium">{_('Date')}</span>
               <Input
@@ -173,16 +174,25 @@ export default function JournalEntryForm({
           </CardDescription>
         </CardHeader>
         <CardContent>
-          <Table>
+          <Table
+            className="ledger-table ledger-table--wide"
+            aria-label={_('Journal Lines')}
+          >
             <TableHeader>
               <TableRow>
-                <TableCell className="w-[35%]">{_('Account')}</TableCell>
-                <TableCell>{_('Line Description')}</TableCell>
-                <TableCell className="w-36 text-right">{_('Debit')}</TableCell>
-                <TableCell className="w-36 text-right">
+                <TableHead scope="col" className="w-[35%]">
+                  {_('Account')}
+                </TableHead>
+                <TableHead scope="col">{_('Line Description')}</TableHead>
+                <TableHead scope="col" className="w-36 text-right">
+                  {_('Debit')}
+                </TableHead>
+                <TableHead scope="col" className="w-36 text-right">
                   {_('Credit')}
-                </TableCell>
-                <TableCell className="w-10" />
+                </TableHead>
+                <TableHead scope="col" className="w-10">
+                  <span className="sr-only">{_('Actions')}</span>
+                </TableHead>
               </TableRow>
             </TableHeader>
             <TableBody>
@@ -190,6 +200,9 @@ export default function JournalEntryForm({
                 <TableRow key={index}>
                   <TableCell>
                     <select
+                      aria-label={_('Account for line ${line}', {
+                        line: index + 1
+                      })}
                       className={selectClass}
                       value={line.account}
                       onChange={(e) =>
@@ -206,6 +219,9 @@ export default function JournalEntryForm({
                   </TableCell>
                   <TableCell>
                     <Input
+                      aria-label={_('Description for line ${line}', {
+                        line: index + 1
+                      })}
                       value={line.description}
                       onChange={(e) =>
                         setLine(index, { description: e.target.value })
@@ -214,6 +230,9 @@ export default function JournalEntryForm({
                   </TableCell>
                   <TableCell>
                     <Input
+                      aria-label={_('Debit for line ${line}', {
+                        line: index + 1
+                      })}
                       type="number"
                       min="0"
                       step="0.01"
@@ -229,6 +248,9 @@ export default function JournalEntryForm({
                   </TableCell>
                   <TableCell>
                     <Input
+                      aria-label={_('Credit for line ${line}', {
+                        line: index + 1
+                      })}
                       type="number"
                       min="0"
                       step="0.01"
@@ -244,6 +266,7 @@ export default function JournalEntryForm({
                   </TableCell>
                   <TableCell>
                     <Button
+                      aria-label={_('Remove line ${line}', { line: index + 1 })}
                       variant="ghost"
                       disabled={lines.length <= 2}
                       onClick={(e) => {
@@ -258,37 +281,41 @@ export default function JournalEntryForm({
                   </TableCell>
                 </TableRow>
               ))}
-              <TableRow>
-                <TableCell>
-                  <Button
-                    variant="outline"
-                    onClick={(e) => {
-                      e.preventDefault();
-                      setLines((current) => [...current, emptyLine()]);
-                    }}
-                  >
-                    {_('Add line')}
-                  </Button>
-                </TableCell>
-                <TableCell className="text-right font-semibold">
-                  {_('Total')}
-                </TableCell>
-                <TableCell className="text-right tabular-nums font-semibold">
-                  {formatMoney(totalDebit / 100)}
-                </TableCell>
-                <TableCell className="text-right tabular-nums font-semibold">
-                  {formatMoney(totalCredit / 100)}
-                </TableCell>
-                <TableCell />
-              </TableRow>
             </TableBody>
           </Table>
+          <div className="ledger-actions ledger-line-summary">
+            <Button
+              type="button"
+              variant="outline"
+              onClick={() => setLines((current) => [...current, emptyLine()])}
+            >
+              <Plus aria-hidden="true" size={16} />
+              {_('Add line')}
+            </Button>
+            <dl className="ledger-totals">
+              <div>
+                <dt>{_('Total debit')}</dt>
+                <dd>{formatMoney(totalDebit / 100)}</dd>
+              </div>
+              <div>
+                <dt>{_('Total credit')}</dt>
+                <dd>{formatMoney(totalCredit / 100)}</dd>
+              </div>
+            </dl>
+          </div>
           <div
-            className={`mt-3 text-sm font-medium ${
-              balanced ? 'text-green-700' : 'text-destructive'
+            role="status"
+            className={`ledger-balance ${
+              balanced
+                ? 'text-green-700'
+                : difference
+                ? 'text-destructive'
+                : 'text-muted-foreground'
             }`}
           >
-            {balanced
+            {!totalDebit && !totalCredit
+              ? _('Add debit and credit amounts to balance the entry.')
+              : balanced
               ? _('Balanced')
               : _('Out of balance by ${amount}', {
                   amount: formatMoney(Math.abs(difference) / 100)
@@ -297,9 +324,9 @@ export default function JournalEntryForm({
         </CardContent>
       </Card>
 
-      <div className="flex border-t border-border pt-4 justify-between">
+      <div className="ledger-actions border-t border-border pt-4">
         <Button
-          variant="destructive"
+          variant="outline"
           onClick={() => {
             window.location.href = gridUrl;
           }}

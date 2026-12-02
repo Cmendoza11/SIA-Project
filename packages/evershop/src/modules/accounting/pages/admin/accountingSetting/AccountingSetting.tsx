@@ -73,11 +73,11 @@ export default function AccountingSetting({
 }: AccountingSettingProps) {
   return (
     <div className="main-content-inner">
-      <div className="grid grid-cols-6 gap-x-5 grid-flow-row">
-        <div className="col-span-2">
+      <div className="ledger-settings">
+        <div>
           <SettingMenu />
         </div>
-        <div className="col-span-4">
+        <div className="min-w-0">
           <Form
             method="POST"
             id="accountingSetting"
@@ -96,7 +96,7 @@ export default function AccountingSetting({
               </CardHeader>
               <CardContent className="space-y-3">
                 <CardTitle>{_('Company')}</CardTitle>
-                <div className="grid grid-cols-2 gap-4">
+                <div className="ledger-fields">
                   <InputField
                     name="accountingCompanyName"
                     label={_('Registered Company Name')}
@@ -118,7 +118,7 @@ export default function AccountingSetting({
               </CardContent>
               <CardContent className="pt-3 border-t border-border space-y-3">
                 <CardTitle>{_('Ledger')}</CardTitle>
-                <div className="grid grid-cols-2 gap-4">
+                <div className="ledger-fields">
                   <SelectField
                     name="accountingCurrency"
                     label={_('Ledger Currency')}
@@ -168,7 +168,7 @@ export default function AccountingSetting({
                 <CardDescription>
                   {_('Which account each automatic posting uses')}
                 </CardDescription>
-                <div className="grid grid-cols-2 gap-4">
+                <div className="ledger-fields">
                   {settings.roles.map((role) => {
                     const options = accounts.filter((a) =>
                       role.types.includes(a.type)

@@ -7,6 +7,7 @@ function BackIcon({ backUrl = undefined }: { backUrl?: string }) {
   return (
     <a
       href={backUrl}
+      aria-label="Go back"
       className="breadcrum-icon border block border-border rounded mr-2"
     >
       <span className="flex items-center justify-center">
@@ -23,10 +24,17 @@ function BackIcon({ backUrl = undefined }: { backUrl?: string }) {
   );
 }
 
-function Heading({ heading }: { heading: string }) {
+function Heading({
+  heading,
+  description
+}: {
+  heading: string;
+  description?: string;
+}) {
   return (
     <div className="self-center">
       <h1 className="page-heading-title">{heading}</h1>
+      {description && <p className="page-heading-description">{description}</p>}
     </div>
   );
 }
@@ -34,9 +42,14 @@ function Heading({ heading }: { heading: string }) {
 export interface PageHeadingProps {
   backUrl?: string;
   heading: string;
+  description?: string;
 }
 
-function PageHeading({ backUrl = undefined, heading }: PageHeadingProps) {
+function PageHeading({
+  backUrl = undefined,
+  heading,
+  description
+}: PageHeadingProps) {
   if (!heading) {
     return null;
   }
@@ -59,7 +72,8 @@ function PageHeading({ backUrl = undefined, heading }: PageHeadingProps) {
             {
               component: { default: Heading },
               props: {
-                heading
+                heading,
+                description
               },
               sortOrder: 0,
               id: 'heading'
