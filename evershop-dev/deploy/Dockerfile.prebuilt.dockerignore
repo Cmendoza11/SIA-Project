@@ -1,0 +1,8 @@
+**/node_modules
+**/dist
+.evershop/sitemap
+.env
+.git
+media
+public
+packages/create-evershop-app

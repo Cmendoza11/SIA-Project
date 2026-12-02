@@ -15,7 +15,9 @@ function simpleHash(str: string): string {
 
 export function generateComponentKey(text: string): string {
   // Remove everything before '/src/' or '/dist/'
-  const subPath = text.split('/src/')[1] || text.split('/dist/')[1];
+  const normalizedPath = text.replace(/\\/g, '/');
+  const subPath =
+    normalizedPath.split('/src/')[1] || normalizedPath.split('/dist/')[1];
   if (!subPath) {
     return `e${simpleHash(text)}`;
   }

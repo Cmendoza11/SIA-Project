@@ -45,11 +45,16 @@ export function NavigationItem({ Icon, url, title }: NavigationItemProps) {
 
   return (
     <li className={isActive ? 'active nav-item' : 'nav-item'}>
-      <a href={url} className="flex justify-left">
-        <i className="menu-icon">
+      <a
+        href={url}
+        className="flex justify-left"
+        aria-label={title}
+        aria-current={isActive ? 'true' : undefined}
+      >
+        <i className="menu-icon" aria-hidden="true">
           <Icon />
         </i>
-        {title}
+        <span>{title}</span>
       </a>
     </li>
   );

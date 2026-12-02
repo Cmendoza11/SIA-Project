@@ -1,0 +1,5 @@
+{
+  "methods": ["POST", "OPTIONS"],
+  "path": "/accounting/integration/transactions",
+  "access": "public"
+}

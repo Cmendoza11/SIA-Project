@@ -2,6 +2,7 @@ import { NavigationItemGroup } from '@components/admin/NavigationItemGroup.js';
 import { _ } from '@evershop/evershop/lib/locale/translate/_';
 import { BookOpen, FilePlus2, ListTree, Settings } from 'lucide-react';
 import React from 'react';
+import './AccountingAdmin.scss';
 
 interface AccountingMenuGroupProps {
   accountGrid: string;

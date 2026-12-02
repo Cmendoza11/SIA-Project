@@ -1,23 +1,32 @@
-version: '3.8'
-
 services:
   app:
-    image: evershop/evershop:latest
-    restart: always
+    build: .
+    image: vertex-commerce:latest
+    restart: unless-stopped
     environment:
       DB_HOST: database
       DB_PORT: 5432
       DB_PASSWORD: postgres
       DB_USER: postgres
-      DB_NAME: postgres
+      DB_NAME: evershop
+      DB_SSLMODE: disable
+      # "system:key" pairs for the accounting integration API, set in .env
+      ACCOUNTING_API_KEYS: ${ACCOUNTING_API_KEYS:-}
+      JWT_ADMIN_SECRET: ${JWT_ADMIN_SECRET:-}
+      JWT_ADMIN_REFRESH_SECRET: ${JWT_ADMIN_REFRESH_SECRET:-}
+    volumes:
+      - media:/app/media
     networks:
       - myevershop
     depends_on:
-      - database
+      database:
+        condition: service_healthy
     ports:
-      - 3000:3000
-  
-  #The postgres database: 
+      # Port 80 = plain http://<ec2-public-dns> (open to everyone in the security group)
+      - "80:3000"
+      - "3000:3000"
+
+  #The postgres database:
   database:
     image: postgres:16
     restart: unless-stopped
@@ -26,9 +35,15 @@ services:
     environment:
       POSTGRES_PASSWORD: postgres
       POSTGRES_USER: postgres
-      POSTGRES_DB: postgres
+      POSTGRES_DB: evershop
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d evershop"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
     ports:
-      - "5432:5432"
+      # Only reachable from the EC2 machine itself, never from the internet
+      - "127.0.0.1:5433:5432"
     networks:
       - myevershop
 
@@ -39,3 +54,4 @@ networks:
 
 volumes:
   postgres-data:
+  media:
