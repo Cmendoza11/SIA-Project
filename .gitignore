@@ -50,3 +50,6 @@ PRODUCT.md
 stress-report-*
 jmeter.log
 stress_test.py
+
+# API keys for the demo script
+integration-keys.txt
