@@ -1,0 +1,6 @@
+# Quick update of an existing image after backend-only changes (no React pages),
+# so the webpack output in the image is reused:
+#   sudo docker build -f deploy/Dockerfile.patch -t vertex-commerce:latest .
+FROM vertex-commerce:latest
+COPY packages/evershop/src/modules/accounting ./packages/evershop/src/modules/accounting
+RUN npm run compile

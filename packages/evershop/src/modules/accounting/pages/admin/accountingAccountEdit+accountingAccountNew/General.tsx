@@ -44,7 +44,7 @@ export default function General({ account, types = [] }: AccountProps) {
         </CardDescription>
       </CardHeader>
       <CardContent>
-        <div className="grid grid-cols-2 gap-4">
+        <div className="ledger-fields">
           <InputField
             name="code"
             label={_('Account Code')}

@@ -1,9 +1,17 @@
 body.dashboard {
   .main-content-inner {
-    max-width: 62.5rem;
-    margin: 1.875rem auto;
+    max-width: 1680px;
+    margin: 0 auto;
   }
   .page-heading {
-    max-width: 62.5rem;
+    max-width: none;
+    margin-bottom: 1.5rem;
   }
+}
+
+@media (max-width: 900px) {
+  body.dashboard .main-content-inner > .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  body.dashboard .main-content-inner > .grid > div { grid-column: span 1 / span 1; }
 }

@@ -1,14 +1,17 @@
 import { GridPagination } from '@components/admin/grid/GridPagination.js';
 import { Card, CardContent, CardHeader } from '@components/common/ui/Card.js';
+import { Button } from '@components/common/ui/Button.js';
 import { Input } from '@components/common/ui/Input.js';
 import {
   Table,
   TableBody,
   TableCell,
+  TableHead,
   TableHeader,
   TableRow
 } from '@components/common/ui/Table.js';
 import { _ } from '@evershop/evershop/lib/locale/translate/_';
+import { Search } from 'lucide-react';
 import React from 'react';
 import { formatMoney } from '../../../components/formatMoney.js';
 import './General.scss';
@@ -36,50 +39,77 @@ export default function JournalGrid({
     keyword?: string;
   };
 }) {
+  const search = (value: string) => {
+    const url = new URL(window.location.href);
+    const term = value.trim();
+    if (term) url.searchParams.set('keyword', term);
+    else url.searchParams.delete('keyword');
+    url.searchParams.delete('page');
+    window.location.assign(url.href);
+  };
+
   return (
-    <Card>
+    <Card className="ledger-card">
       <CardHeader>
-        <div className="w-80">
-          <Input
-            placeholder={_('Search description or reference')}
-            defaultValue={keyword ?? ''}
-            onKeyDown={(e: any) => {
-              if (e.key === 'Enter') {
-                const url = new URL(document.location.href);
-                const value = e.target.value.trim();
-                if (value) {
-                  url.searchParams.set('keyword', value);
-                } else {
-                  url.searchParams.delete('keyword');
-                }
-                url.searchParams.delete('page');
-                window.location.href = url.href;
-              }
+        <div className="ledger-toolbar">
+          <form
+            className="ledger-filters"
+            role="search"
+            onSubmit={(event) => {
+              event.preventDefault();
+              search(
+                String(new FormData(event.currentTarget).get('keyword') ?? '')
+              );
             }}
-          />
+          >
+            <div className="ledger-search">
+              <Search aria-hidden="true" />
+              <Input
+                name="keyword"
+                aria-label={_('Search journal entries')}
+                placeholder={_('Search description or reference')}
+                defaultValue={keyword ?? ''}
+              />
+            </div>
+            <Button type="submit" variant="secondary">
+              {_('Search')}
+            </Button>
+            {keyword && (
+              <Button type="button" variant="ghost" onClick={() => search('')}>
+                {_('Clear search')}
+              </Button>
+            )}
+          </form>
+          <span className="ledger-count">
+            {_('${total} journal entries', { total })}
+          </span>
         </div>
       </CardHeader>
       <CardContent>
-        <Table>
+        <Table
+          className="ledger-table ledger-table--wide"
+          aria-label={_('Journal Entries')}
+        >
           <TableHeader>
             <TableRow>
-              <TableCell>{_('Entry No.')}</TableCell>
-              <TableCell>{_('Date')}</TableCell>
-              <TableCell>{_('Reference')}</TableCell>
-              <TableCell>{_('Description')}</TableCell>
-              <TableCell>{_('Source')}</TableCell>
-              <TableCell className="text-right">{_('Debit')}</TableCell>
-              <TableCell className="text-right">{_('Credit')}</TableCell>
+              <TableHead scope="col">{_('Entry No.')}</TableHead>
+              <TableHead scope="col">{_('Date')}</TableHead>
+              <TableHead scope="col">{_('Reference')}</TableHead>
+              <TableHead scope="col">{_('Description')}</TableHead>
+              <TableHead scope="col">{_('Source')}</TableHead>
+              <TableHead scope="col" className="text-right">
+                {_('Debit')}
+              </TableHead>
+              <TableHead scope="col" className="text-right">
+                {_('Credit')}
+              </TableHead>
             </TableRow>
           </TableHeader>
           <TableBody>
             {items.map((e) => (
               <TableRow key={e.uuid}>
                 <TableCell>
-                  <a
-                    href={e.viewUrl}
-                    className="hover:underline font-medium font-mono"
-                  >
+                  <a href={e.viewUrl} className="ledger-link font-mono">
                     {e.entryNumber}
                   </a>
                 </TableCell>
@@ -96,9 +126,7 @@ export default function JournalGrid({
                       e.source.label
                     )
                   ) : (
-                    <span className="text-muted-foreground">
-                      {_('Manual')}
-                    </span>
+                    <span className="text-muted-foreground">{_('Manual')}</span>
                   )}
                 </TableCell>
                 <TableCell className="text-right tabular-nums">
@@ -112,8 +140,10 @@ export default function JournalGrid({
           </TableBody>
         </Table>
         {items.length === 0 && (
-          <div className="flex w-full justify-center mt-2">
-            {_('There is no journal entry to display')}
+          <div className="ledger-empty">
+            {keyword
+              ? _('No journal entries match your search.')
+              : _('No journal entries have been posted yet.')}
           </div>
         )}
         <GridPagination total={total} limit={limit} page={page} />

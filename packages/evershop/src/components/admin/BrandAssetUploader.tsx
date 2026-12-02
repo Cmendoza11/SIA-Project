@@ -152,6 +152,9 @@ export function BrandAssetUploader({
       setValue(heightName, String(probe.naturalHeight));
     };
     probe.src = image.url;
+    return () => {
+      probe.onload = null;
+    };
   }, [image, widthName, heightName, setValue]);
 
   return (
